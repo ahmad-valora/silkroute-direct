@@ -1,0 +1,59 @@
+{
+ "settings": {
+  "whatsapp": "923064162585"
+ },
+ "products": [
+  {
+   "id": "p1",
+   "sku": "HG-101",
+   "title": "Artisanal Ribbed Amber Glass Carafe & Tumbler Set",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 50,
+   "unit": "sets",
+   "bufferNote": "2%–3% Spare Glass Buffer",
+   "spec": "Hand-blown glass · Double-wall EPE foam carton · Ideal for cafes, events & gift wholesalers",
+   "image": "images/glass.jpg",
+   "added": "2026-12-19T00:00:00Z"
+  },
+  {
+   "id": "p2",
+   "sku": "MB-201",
+   "title": "65W GaN Dual USB-C Fast Charger + Braided Cable Kit",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1%–2% DOA Replacement Allowance",
+   "spec": "Power-meter tested real 65W PD output · Braided nylon cable · Fast wholesale mover",
+   "image": "images/mobile.jpg",
+   "added": "2026-12-19T00:00:00Z"
+  },
+  {
+   "id": "p3",
+   "sku": "AT-301",
+   "title": "Plug-and-Play Wireless CarPlay / Android Auto Adapter",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 50,
+   "unit": "pcs",
+   "bufferNote": "2% DOA Spare + Compatibility Guide",
+   "spec": "For factory-wired CarPlay / Android Auto screens · Compact Air box",
+   "image": "images/auto.jpg",
+   "added": "2026-12-19T00:00:00Z"
+  },
+  {
+   "id": "p4",
+   "sku": "KA-401",
+   "title": "Heavy-Duty 1500W Stainless Steel Glass-Jar Blender",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "units",
+   "bufferNote": "Spare Blade & Coupling Available",
+   "spec": "220V–240V Pakistan plug · Pure copper motor · Thick glass jar · QC bench-tested",
+   "image": "images/kitchen.jpg",
+   "added": "2026-12-19T00:00:00Z"
+  }
+ ]
+}
