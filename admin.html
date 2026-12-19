@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>SilkRoute Admin</title>
+<style>
+:root{--bg:#0B0C0F;--card:#14151A;--line:#2a2c33;--gold:#E6C068;--txt:#F5F2EB;--mut:#9a9ca5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,sans-serif;padding:14px;max-width:760px;margin:auto}
+h1{font-size:20px;margin:6px 0}h2{font-size:15px;color:var(--gold);margin:0 0 8px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+input,select,textarea{width:100%;background:#0B0C0F;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:9px;margin:3px 0 8px;font:inherit}
+label{font-size:12px;color:var(--mut)}.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button{background:var(--gold);color:#000;border:0;border-radius:8px;padding:10px 14px;font-weight:700;margin:4px 4px 0 0}
+button.s{background:#2a2c33;color:var(--txt)}button.d{background:#5b1f27;color:#ffb4bd}
+.p{border-top:1px solid var(--line);padding:10px 0}.p small{color:var(--mut);display:block}
+.priv{border:1px dashed #b8860b;border-radius:10px;padding:10px;margin-top:6px}
+#msg{position:sticky;top:6px;background:#1d3a2a;border-radius:8px;padding:8px;display:none;z-index:9}
+img.t{width:46px;height:46px;object-fit:cover;border-radius:8px;float:left;margin-right:10px}
+</style></head><body>
+<h1>SilkRoute Admin</h1><div id="msg"></div>
+
+<div class="c" id="cfgBox"><h2>1. GitHub connection (this phone only)</h2>
+<div class="g"><div><label>GitHub username</label><input id="owner" value="ahmad-valora"></div>
+<div><label>Repository</label><input id="repo" value="silkroute-direct"></div></div>
+<div class="g"><div><label>Branch</label><input id="branch" value="main"></div>
+<div><label>Access token</label><input id="token" type="password" placeholder="github_pat_..."></div></div>
+<button onclick="saveCfg()">Save &amp; load products</button></div>
+
+<div class="c"><h2>2. Add / edit product</h2>
+<form id="f" onsubmit="return pub(event)"><input type="hidden" id="eid">
+<div class="g"><div><label>SKU</label><input id="sku" required placeholder="HG-102"></div>
+<div><label>Category</label><select id="cat"><option>Handmade Glass</option><option>Mobile Accessories</option><option>Auto Tech</option><option>Kitchen Appliances</option></select></div></div>
+<label>Title</label><input id="title" required maxlength="90">
+<div class="g"><div><label>Shipping</label><select id="ship"><option>Sea (45–55d)</option><option>Air (10–15d)</option></select></div>
+<div><label>Buffer note</label><input id="buf" value="Photos &amp; test video before dispatch"></div></div>
+<div class="g"><div><label>MOQ</label><input id="moq" type="number" min="1" value="50" required></div>
+<div><label>Unit</label><input id="unit" value="pcs" required></div></div>
+<label>Specs (public)</label><input id="spec" required maxlength="180">
+<div class="g"><div><label>Photo</label><input id="img" type="file" accept="image/*"></div>
+<div><label>Video link (optional)</label><input id="vid" type="url"></div></div>
+<div class="priv"><h2>Private — never published</h2>
+<div class="g"><div><label>Factory / company</label><input id="fac"></div><div><label>Cost price (any currency)</label><input id="cost"></div></div>
+<div class="g"><div><label>Commission from factory %</label><input id="cf" type="number" step="0.1"></div><div><label>Commission from buyer %</label><input id="cb" type="number" step="0.1"></div></div>
+<label>Notes</label><input id="notes"></div>
+<button type="submit" id="go">Publish product</button><button type="button" class="s" onclick="resetF()">Clear</button>
+<div id="share"></div></form></div>
+
+<div class="c"><h2>3. Products (<span id="n">0</span>)</h2><div id="list"></div>
+<button class="s" onclick="bk()">Backup private data</button>
+<button class="s" onclick="document.getElementById('rs').click()">Restore backup</button><input id="rs" type="file" hidden accept=".json" onchange="rst(event)"></div>
+
+<div class="c"><h2>Commission tracker (private)</h2>
+<div class="g"><div><label>Buyer</label><input id="ob"></div><div><label>Product SKU</label><input id="os"></div></div>
+<div class="g"><div><label>Factory commission (amount)</label><input id="of" type="number"></div><div><label>Buyer service fee (amount)</label><input id="ou" type="number"></div></div>
+<button onclick="addOrd()">Add order</button><div id="ol"></div><p id="ot"></p></div>
+
+<div class="c"><h2>4. Public settings</h2><label>WhatsApp number (923xxxxxxxxx)</label><input id="wa">
+<h2 style="margin-top:10px">About you (public)</h2><div class="g"><div><label>Name</label><input id="an"></div><div><label>City</label><input id="ac"></div></div><label>Short story (China experience, what you do)</label><textarea id="at" rows="3"></textarea><label>Proof links, one per line: Title | YouTube or video/photo link</label><textarea id="pf" rows="4"></textarea><button onclick="saveSet()">Save settings</button></div>
+
+<script>
+const $=id=>document.getElementById(id);let D={settings:{},products:[]},SHA=null;
+const cfg=()=>JSON.parse(localStorage.getItem('srd_admin')||'{}');
+const priv=()=>JSON.parse(localStorage.getItem('srd_priv')||'{}');
+const say=(t,bad)=>{const m=$('msg');m.textContent=t;m.style.background=bad?'#5b1f27':'#1d3a2a';m.style.display='block';setTimeout(()=>m.style.display='none',5000)};
+const enc=s=>btoa(unescape(encodeURIComponent(s))),dec=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+async function gh(path,opt={}){const c=cfg(),put=opt.method==='PUT';
+ const r=await fetch(`https://api.github.com/repos/${c.owner}/${c.repo}/contents/${path}`+(put?'':`?ref=${c.branch}`),{...opt,headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'}});
+ if(!r.ok)throw new Error(r.status===401?'Token wrong or expired':r.status===404?'Repo/file not found':'GitHub error '+r.status);return r.json()}
+async function load(){const j=await gh('products.json');SHA=j.sha;D=JSON.parse(dec(j.content));D.products=D.products||[];D.settings=D.settings||{};render()}
+async function save(msg){const c=cfg();const j=await gh('products.json',{method:'PUT',body:JSON.stringify({message:msg,content:enc(JSON.stringify(D,null,1)),sha:SHA,branch:c.branch})});SHA=j.content.sha}
+function saveCfg(){localStorage.setItem('srd_admin',JSON.stringify({owner:$('owner').value.trim(),repo:$('repo').value.trim(),branch:$('branch').value.trim(),token:$('token').value.trim()}));load().then(()=>say('Connected. Products loaded.')).catch(e=>say(e.message,1))}
+function render(){$('n').textContent=D.products.length;const pv=priv();
+ $('list').innerHTML=D.products.map(p=>{const v=pv[p.id]||{};return `<div class="p"><img class="t" src="${E(p.image||'')}"><b>${E(p.sku)}</b> — ${E(p.title)}<small>MOQ ${E(p.moq)} ${E(p.unit)} · ${E(p.category)}</small>
+ <small>🔒 ${E(v.fac||'—')} · cost ${E(v.cost||'—')} · comm ${E(v.cf||0)}% + ${E(v.cb||0)}%</small>
+ <button class="s" onclick="ed('${E(p.id)}')">Edit</button><button class="d" onclick="del('${E(p.id)}')">Delete</button></div>`}).join('')||'<small>No products yet.</small>';
+ const s=D.settings||{};$('wa').value=s.whatsapp||'';const ab=s.about||{};$('an').value=ab.name||'';$('ac').value=ab.city||'';$('at').value=ab.text||'';$('pf').value=(s.proof||[]).map(x=>x.title+' | '+x.url).join('\n')}
+function ed(id){const p=D.products.find(x=>x.id===id),v=priv()[id]||{};$('eid').value=id;$('sku').value=p.sku;$('cat').value=p.category;$('title').value=p.title;$('ship').value=p.shipping;$('buf').value=p.bufferNote||'';$('moq').value=p.moq;$('unit').value=p.unit;$('spec').value=p.spec;$('vid').value=p.videoUrl||'';
+ $('fac').value=v.fac||'';$('cost').value=v.cost||'';$('cf').value=v.cf||'';$('cb').value=v.cb||'';$('notes').value=v.notes||'';$('go').textContent='Update product';scrollTo(0,$('f').offsetTop-20)}
+function resetF(){$('f').reset();$('eid').value='';$('go').textContent='Publish product';$('share').innerHTML=''}
+function shrink(file){return new Promise(r=>{const i=new Image();i.onload=()=>{const k=Math.min(1,1000/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.82).split(',')[1])};i.src=URL.createObjectURL(file)})}
+async function pub(e){e.preventDefault();const b=$('go');b.disabled=true;b.textContent='Publishing...';
+ try{const c=cfg(),id=$('eid').value,old=D.products.find(x=>x.id===id);let image=old?old.image:'';
+  const f=$('img').files[0];if(f){const path='images/'+$('sku').value.trim().toLowerCase().replace(/[^a-z0-9]/g,'')+'-'+Date.now()+'.jpg';
+   await gh(path,{method:'PUT',body:JSON.stringify({message:'Add image',content:await shrink(f),branch:c.branch})});image=path}
+  if(!image){throw new Error('Please choose a product photo')}
+  const p={id:id||'p'+Date.now(),sku:$('sku').value.trim().toUpperCase(),title:$('title').value.trim(),category:$('cat').value,shipping:$('ship').value,moq:+$('moq').value,unit:$('unit').value.trim(),bufferNote:$('buf').value.trim(),spec:$('spec').value.trim(),image,videoUrl:$('vid').value.trim(),added:old?old.added:new Date().toISOString()};
+  if(old)D.products[D.products.indexOf(old)]=p;else D.products.unshift(p);
+  await save((old?'Update ':'Add ')+p.sku);
+  const pv=priv();pv[p.id]={fac:$('fac').value,cost:$('cost').value,cf:$('cf').value,cb:$('cb').value,notes:$('notes').value};localStorage.setItem('srd_priv',JSON.stringify(pv));
+  const url=`https://${c.owner}.github.io/${c.repo}/`,t=`New product on SilkRoute Direct: ${p.title} (MOQ ${p.moq} ${p.unit}). Details: ${url}`;
+  render();$('f').reset();$('eid').value='';say(p.sku+' published. Live in 1–2 minutes.');
+  $('share').innerHTML=old?'':`<p><a style="color:#E6C068" target="_blank" href="https://wa.me/?text=${encodeURIComponent(t)}">Share on WhatsApp group / broadcast →</a></p>`;
+ }catch(err){say(err.message,1)}b.disabled=false;b.textContent='Publish product'}
+async function del(id){if(!confirm('Delete this product from the public site?'))return;try{D.products=D.products.filter(x=>x.id!==id);await save('Remove product');render();say('Deleted.')}catch(e){say(e.message,1)}}
+async function saveSet(){try{D.settings={whatsapp:$('wa').value.replace(/\D/g,''),about:{name:$('an').value,city:$('ac').value,text:$('at').value},proof:$('pf').value.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(x=>x[1]).map(x=>({title:x[0],url:x[1]}))};await save('Update settings');say('Settings published.')}catch(e){say(e.message,1)}}
+function bk(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({priv:priv(),orders:ords()})],{type:'application/json'}));a.download='silkroute-private-backup.json';a.click()}
+function rst(e){const r=new FileReader();r.onload=()=>{const j=JSON.parse(r.result);localStorage.setItem('srd_priv',JSON.stringify(j.priv||j));if(j.orders)localStorage.setItem('srd_orders',JSON.stringify(j.orders));render();rOrd();say('Backup restored.')};r.readAsText(e.target.files[0])}
+const ords=()=>JSON.parse(localStorage.getItem('srd_orders')||'[]');
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function sv(o){localStorage.setItem('srd_orders',JSON.stringify(o));rOrd()}
+function addOrd(){if(!$('ob').value)return say('Enter buyer name',1);const o=ords();o.unshift({id:Date.now(),b:$('ob').value,s:$('os').value,f:+$('of').value||0,u:+$('ou').value||0,fr:0,ur:0,d:new Date().toLocaleDateString()});sv(o);['ob','os','of','ou'].forEach(i=>$(i).value='')}
+function tg(id,k){const o=ords(),x=o.find(y=>y.id===id);x[k]=x[k]?0:1;sv(o)}
+function dOrd(id){if(confirm('Delete this order?'))sv(ords().filter(y=>y.id!==id))}
+function rOrd(){const o=ords();let pe=0,re=0;$('ol').innerHTML=o.map(x=>{pe+=(x.fr?0:x.f)+(x.ur?0:x.u);re+=(x.fr?x.f:0)+(x.ur?x.u:0);return `<div class="p"><b>${E(x.b)}</b> · ${E(x.s)} <small>${x.d}</small><label><input type="checkbox" ${x.fr?'checked':''} onchange="tg(${x.id},'fr')" style="width:auto"> Factory commission ${x.f} received</label><label><input type="checkbox" ${x.ur?'checked':''} onchange="tg(${x.id},'ur')" style="width:auto"> Buyer fee ${x.u} received</label><button class="d" onclick="dOrd(${x.id})">Delete</button></div>`}).join('');$('ot').innerHTML=`Pending: <b>${pe}</b> · Received: <b>${re}</b>`}
+rOrd();
+const c0=cfg();if(c0.token){['owner','repo','branch'].forEach(k=>$(k).value=c0[k]||$(k).value);load().catch(e=>say(e.message,1))}
+</script></body></html>
