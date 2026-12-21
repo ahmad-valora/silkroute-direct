@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797878363755",
+   "sku": "TAP01",
+   "title": "10.26\" 2.5D CarPlay Screen with Dual 1080P Dashcam",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "10.26\" 1600×600 2.5D Display | Allwinner V553 (Linux, 2GB DDR3) | 1080P Front + 1080P Rear Dashcam | BT 5.0 & WiFi 6 | TF max 256GB | 12–24V & AUX | Ind. Rs 14,265 (shipping handle",
+   "image": "images/tap01-1797878361059.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T18:39:23.755Z"
+  },
+  {
    "id": "p1797878221117",
    "sku": "TAP10",
    "title": "10.26\" 2.5D Portable CarPlay Screen",
