@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797873864796",
+   "sku": "B72ABS",
+   "title": "arPlay + 1080P Night Vision Baby Camera (148°)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "1080P 148° F2.6 glass lens | Night vision | Siri & Wi-Fi cam | Needs factory CarPlay | Ind. Rs 9,952",
+   "image": "images/b72abs-1797873860171.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:24:24.796Z"
+  },
+  {
    "id": "p1797873683858",
    "sku": "B71ABS",
    "title": "CarPlay + In-Car Baby Camera (256GB TF, Loop)",
