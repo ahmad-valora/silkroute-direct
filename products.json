@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797879701909",
+   "sku": "AV-PO-01",
+   "title": "400ml Square-Handle Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "400ml capacity | Heat-resistant borosilicate glass | Geometric square handle | 60 pcs/ctn | Ind. Rs 476 (shipping handled directly by company)",
+   "image": "images/avpo01-1797879699196.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T19:01:41.909Z"
+  },
+  {
    "id": "p1797878363755",
    "sku": "TAP01",
    "title": "10.26\" 2.5D CarPlay Screen with Dual 1080P Dashcam",
