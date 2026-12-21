@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797843311157",
+   "sku": "SC-1589",
+   "title": "2-in-1 Heavy Blender & Grinder (Double Cup)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping by supplier/buyer",
+   "spec": "2L mixing + 1L grinder cup | 15-speed | 450W actual (labeled 8500W) | AC 220-240V | CE Certified | Ind. Rs 1,714",
+   "image": "images/sc1589-1797843299953.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T08:55:11.158Z"
+  },
+  {
    "id": "p1797843037328",
    "sku": "SC-1589",
    "title": "SC-1589 — 2-in-1 Blender & Grinder",
