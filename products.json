@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797875412373",
+   "sku": "W31-16",
+   "title": "Android 12 AI Box ABS (2GB+16GB, RK3528s)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 50,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "ABS body | RK3528s | Android 12 | 2GB+16GB | Type-C/USB/HDMI | Wi-Fi 6 + BT 5.4 | Ind. Rs 7,132",
+   "image": "images/w3116-1797875402648.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:50:12.373Z"
+  },
+  {
    "id": "p1797875270635",
    "sku": "W3-32",
    "title": "Android 12 AI Box Private Mold (2GB+32GB)",
