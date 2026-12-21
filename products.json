@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797873683858",
+   "sku": "B71ABS",
+   "title": "CarPlay + In-Car Baby Camera (256GB TF, Loop)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "1080P front + rear | 120° F1.8 | G-sensor + Loop | TF up to 256GB | Needs factory CarPlay | Ind. Rs 9,952",
+   "image": "images/b71abs-1797873680685.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:21:23.858Z"
+  },
+  {
    "id": "p1797873524608",
    "sku": "B433",
    "title": "4-in-1 CarPlay + AirPlay + Miracast (Aluminum)",
