@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797878221117",
+   "sku": "TAP10",
+   "title": "10.26\" 2.5D Portable CarPlay Screen",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "10.26\" 1600×600 2.5D Display | Allwinner F133 (RTOS, 64MB DDR3) | No Built-in Recorder | 480P CVBS Rear Cam | BT 5.0 & WiFi 5 | TF max 256GB | Type-C 5V & AUX | Ind. Rs 11,113",
+   "image": "images/tap10-1797878218583.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T18:37:01.118Z"
+  },
+  {
    "id": "p1797878090217",
    "sku": "P701",
    "title": "7\" Embedded CarPlay & Android Auto Screen",
