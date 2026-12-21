@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797870953695",
+   "sku": "TAB0P",
+   "title": "2-in-1 Wireless CarPlay Adapter (Aluminum Compact)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Compact aluminum alloy | iOS CarPlay & Android Auto | Wi-Fi 6 + BT 5.4 | CE/RoHS/FCC | Ind. Rs 3,085",
+   "image": "images/tab0p-1797870949217.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T16:35:53.696Z"
+  },
+  {
    "id": "p1797870770407",
    "sku": "TAB0E",
    "title": "2-in-1 Wireless CarPlay Adapter (Aluminum Alloy)",
