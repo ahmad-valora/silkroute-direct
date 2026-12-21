@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797874460724",
+   "sku": "W11-16",
+   "title": "Android AI Box Aluminum Mirror (2GB+16GB)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "photos & test video before dispatch; shipping by supplier/buyer",
+   "spec": "Aluminum mirror finish | 2GB+16GB | Wireless CarPlay/AA | YouTube/Netflix | Wi-Fi 6 + BT 5.4 | Ind. Rs 8,128",
+   "image": "images/w1116-1797874457788.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:34:20.724Z"
+  },
+  {
    "id": "p1797874299548",
    "sku": "TAA01-32",
    "title": "Android 10 AI Box (2GB+32GB, A133)",
