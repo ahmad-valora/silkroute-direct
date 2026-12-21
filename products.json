@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797874299548",
+   "sku": "TAA01-32",
+   "title": "Android 10 AI Box (2GB+32GB, A133)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Allwinner A133 | 2GB+32GB | Android 10 | YouTube/Netflix/Play Store | Wi-Fi 6 + BT 5.4 | CE/FCC | Ind. Rs 9,123 shipping separate)",
+   "image": "images/taa0132-1797874295256.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:31:39.548Z"
+  },
+  {
    "id": "p1797874143863",
    "sku": "TAA01-16",
    "title": "Android 10 AI Box (2GB+16GB, A133)",
