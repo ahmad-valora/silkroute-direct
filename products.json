@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797877821559",
+   "sku": "M51A",
+   "title": "\" Waterproof IP67 Moto/Car CarPlay Screen",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "5\" 1440×720 Display | IP67 Waterproof | Allwinner V851 (Linux) | TPMS Supported | 12–24V | Ind. Rs 9,952 (shipping handled directly by company)",
+   "image": "images/m51a-1797877818789.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T18:30:21.559Z"
+  },
+  {
    "id": "p1797877577002",
    "sku": "G1-128",
    "title": "ndroid 13 AI Box (8GB+128GB, SIM)",
