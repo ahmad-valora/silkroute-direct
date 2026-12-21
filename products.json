@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797873014879",
+   "sku": "B414-4IN1",
+   "title": "4-in-1 CarPlay + AirPlay + Miracast Adapter (V851S)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "CPU V851S | CarPlay / Android Auto / AirPlay / Miracast | Wi-Fi 6 + BT 5.4 | 1×USB-A | Ind. Rs 3,981",
+   "image": "images/b4144in1-1797873011256.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:10:14.879Z"
+  },
+  {
    "id": "p1797872862226",
    "sku": "B45",
    "title": "2-in-1 Wireless CarPlay Adapter (Metallic)",
