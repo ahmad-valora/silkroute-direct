@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797843037328",
+   "sku": "SC-1589",
+   "title": "SC-1589 — 2-in-1 Blender & Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 15,
+   "unit": "pcs",
+   "bufferNote": "hotos & test video before dispatch; shipping by supplier/buyer",
+   "spec": "L mixing + 1L grinder cup | 15-speed | 450W actual (labeled 8500W) | AC 220-240V | CE Certified | Ind. Rs 1,714",
+   "image": "images/sc1589-1797843032881.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T08:50:37.328Z"
+  },
+  {
    "id": "p1797792380526",
    "sku": "SC-8602",
    "title": "2.0L Stainless Electric Meat Grinder",
