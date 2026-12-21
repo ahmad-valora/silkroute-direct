@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797875604598",
+   "sku": "W32-16",
+   "title": "Android 12 AI Box Compact (2GB+16GB, RK3528s)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Compact ABS | RK3528s | Android 12 | 2GB+16GB | Type-C/USB/HDMI | Wi-Fi 6 + BT 5.4 | Ind. Rs 6,966",
+   "image": "images/w3216-1797875601965.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:53:24.599Z"
+  },
+  {
    "id": "p1797875412373",
    "sku": "W31-16",
    "title": "Android 12 AI Box ABS (2GB+16GB, RK3528s)",
