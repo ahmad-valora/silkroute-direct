@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797880539169",
+   "sku": "AV-PO-05",
+   "title": "400ml Smoked-Black Diamond Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "400ml capacity | Translucent smoked-black diamond-cut glass | Heat-resistant | 60 pcs/ctn | Ind. Rs 881 (shipping handled directly by company)",
+   "image": "images/avpo05-1797880536362.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T19:15:39.169Z"
+  },
+  {
    "id": "p1797880349584",
    "sku": "AV-PO-04",
    "title": "Bamboo-Base Smooth Glass Coffee Dripper (Large)",
