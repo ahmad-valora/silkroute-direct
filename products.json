@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797872272216",
+   "sku": "B424",
+   "title": "2-in-1 Wireless CarPlay Adapter (ABS Private)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Glossy private mold | iOS CarPlay & Android Auto | Wi-Fi 6 + BT 5.4 | CE/RoHS/FCC | Ind. Rs 2,654",
+   "image": "images/b424-1797872267656.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T16:57:52.216Z"
+  },
+  {
    "id": "p1797872134444",
    "sku": "B414",
    "title": "2-in-1 Wireless CarPlay Adapter (ABS Mini)",
