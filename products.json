@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797875978000",
+   "sku": "G2-64",
+   "title": "Android 13 8-Core AI Box (4GB+64GB, SIM)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "QCM6125 8-Core | 4GB+64GB | Android 13 | SIM/TF/HDMI/Type-C | Wi-Fi 6 + BT 5.4 | FCC/EMC | Ind. Rs 27,866",
+   "image": "images/g264-1797875971283.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:59:38.000Z"
+  },
+  {
    "id": "p1797875604598",
    "sku": "W32-16",
    "title": "Android 12 AI Box Compact (2GB+16GB, RK3528s)",
