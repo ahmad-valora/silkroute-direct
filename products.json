@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797878090217",
+   "sku": "P701",
+   "title": "7\" Embedded CarPlay & Android Auto Screen",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "7\" 1024×600 Embedded Screen | Allwinner F133 (RTOS, 64MB DDR3) | 480P Rear Cam | BT 5.0 & WiFi 5 | TF max 256GB | Type-C 5V & AUX | Ind. Rs 7,298 (shipping handled directly by comp",
+   "image": "images/p701-1797878087793.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T18:34:50.217Z"
+  },
+  {
    "id": "p1797877958357",
    "sku": "TAP12",
    "title": "6.86\" Capacitive Touchscreen CarPlay Screen",
