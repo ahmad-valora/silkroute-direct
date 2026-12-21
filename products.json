@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797875270635",
+   "sku": "W3-32",
+   "title": "Android 12 AI Box Private Mold (2GB+32GB)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Aluminum private mold | RK3528 | Android 12 | 2GB+32GB | Type-C/USB/HDMI | Wi-Fi 6 + BT 5.4 | Ind. Rs 11,611",
+   "image": "images/w332-1797875263579.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:47:50.635Z"
+  },
+  {
    "id": "p1797875125802",
    "sku": "W3-16",
    "title": "Android 12 AI Box Private Mold (2GB+16GB)",
