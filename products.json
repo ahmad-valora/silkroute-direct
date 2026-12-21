@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797872626310",
+   "sku": "B42",
+   "title": "2-in-1 Wireless CarPlay Adapter (Electroplated)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Electroplated metallic finish | iOS CarPlay & Android Auto | Wi-Fi 6 + BT 5.4 | CE/RoHS/FCC | Ind. Rs 2,720",
+   "image": "images/b42-1797872623314.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:03:46.310Z"
+  },
+  {
    "id": "p1797872507270",
    "sku": "B432",
    "title": "2-in-1 Wireless CarPlay Adapter (PCTG Translucent)",
