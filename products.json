@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797871815163",
+   "sku": "B127",
+   "title": "-in-1 Wireless CarPlay & Android Auto Dongle",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "LED status indicator | iOS CarPlay & Android Auto | Wi-Fi 6 + BT 5.4 | CE/RoHS/FCC | Ind. Rs 2,886",
+   "image": "images/b127-1797871810455.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T16:50:15.163Z"
+  },
+  {
    "id": "p1797871629150",
    "sku": "TAB09",
    "title": "2-in-1 Wireless CarPlay Adapter (ABS Slim)",
