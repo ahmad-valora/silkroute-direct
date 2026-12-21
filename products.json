@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797874988695",
+   "sku": "W1-32",
+   "title": "Android 12 AI Box Aluminum (2GB+32GB, RK3528)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "RK3528 | Android 12 | 2GB+32GB | Type-C/USB/HDMI | YouTube/Netflix/Play Store | Wi-Fi 6 + BT 5.4 | Ind. Rs 11,611",
+   "image": "images/w132-1797874985061.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T17:43:08.695Z"
+  },
+  {
    "id": "p1797874734662",
    "sku": "W1-16",
    "title": "Android 12 AI Box Aluminum (2GB+16GB, RK3528)",
