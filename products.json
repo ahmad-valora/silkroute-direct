@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797870512797",
+   "sku": "B121",
+   "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (ABS)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch",
+   "spec": "Photos & test video before dispatch; shipping handled directly by company",
+   "image": "images/b121-1797870508517.jpg",
+   "videoUrl": "",
+   "added": "2026-12-21T16:28:32.797Z"
+  },
+  {
    "id": "p1797843037328",
    "sku": "SC-1589",
    "title": "SC-1589 — 2-in-1 Blender & Grinder",
