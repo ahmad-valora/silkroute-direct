@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797956824522",
+   "sku": "AB029",
+   "title": "Sculpted Pine-Tree Glass Mug (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB029 for latest quote & OEM options.",
+   "spec": "500ml capacity, tiered translucent teal pine-tree silhouette, fitted domed lid with ball finial, star-top glass stirrer spoon, curved handle. Shipping & customs handled directly by",
+   "image": "images/ab029-1797956820563.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:27:04.522Z"
+  },
+  {
    "id": "p1797956650081",
    "sku": "AB010-03",
    "title": "Wavy Pink-Stem Cocktail Glass (340ml)",
