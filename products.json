@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797946693722",
+   "sku": "AV-GL-03",
+   "title": "400ml Wood-Handle Glass Coffee Pot",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "400ml | 8×9.8 cm | High-borosilicate glass + wood handle | High-temp annealed | 24 pcs/ctn | Ind. Rs 857 (shipping handled directly by company)",
+   "image": "images/avgl03-1797946689436.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T13:38:13.722Z"
+  },
+  {
    "id": "p1797946402276",
    "sku": "AV-GL-02",
    "title": "600ml Beech-Handle Glass Coffee Server",
