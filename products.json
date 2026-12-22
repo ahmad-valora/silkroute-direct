@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797958977985",
+   "sku": "AH08",
+   "title": "Emerald Carved Lotus Coffee Pot (600ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH08 for latest quote & OEM options.",
+   "spec": "600ml capacity, emerald green multi-faceted embossed lotus-pattern borosilicate glass server with matching tinted handle and fitted glass lid. Shipping & customs handled directly b",
+   "image": "images/ah08-1797958974783.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T17:02:57.985Z"
+  },
+  {
    "id": "p1797958798961",
    "sku": "AH05",
    "title": "Vacuum Siphon Coffee Brewer (600ml)",
