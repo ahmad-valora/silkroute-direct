@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797956452486",
+   "sku": "AB010-01",
+   "title": "Beaded Cobalt-Stem Fluted Glass (360ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB010-01 on WhatsApp for latest quote & OEM options.",
+   "spec": "360ml capacity, vertically fluted clear goblet bowl, stacked cobalt-blue beaded glass stem, translucent green pedestal base. Shipping & customs handled directly by the company.",
+   "image": "images/ab01001-1797956449641.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:20:52.487Z"
+  },
+  {
    "id": "p1797956276815",
    "sku": "AB05",
    "title": "Mountain-Base Infuser Glass (270ml)",
