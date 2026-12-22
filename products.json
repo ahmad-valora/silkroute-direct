@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797939730953",
+   "sku": "AV-PO-14",
+   "title": "our-Over Glass Coffee Carafe (Variant A)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Borosilicate heat-resistant glass | Pour-over coffee carafe | 60 pcs/ctn | Ind. Rs 786 (shipping handled directly by company)",
+   "image": "images/avpo14-1797939728294.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T11:42:10.953Z"
+  },
+  {
    "id": "p1797939531195",
    "sku": "AV-PO-13",
    "title": "300ml Silicone-Sleeve Glass Pour-Over Server",
