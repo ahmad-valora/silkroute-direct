@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797959930925",
+   "sku": "CW03-02",
+   "title": "Ribbed Walnut-Lid Bean Jar (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU CW03-02 for latest quote & OEM options.",
+   "spec": "500ml fluted wide-mouth glass • Dark walnut airtight lid • Fresh coffee & dry goods storage. Direct company shipping.",
+   "image": "images/cw0302-1797959926902.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T17:18:50.925Z"
+  },
+  {
    "id": "p1797959804768",
    "sku": "CW01-03",
    "title": "Cork-Ball Glass Storage Jar (1200ml)",
