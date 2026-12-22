@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797958630302",
+   "sku": "AH02",
+   "title": "Smoke-Gray O-Handle Coffee Server (400ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH02 for latest quote & OEM options.",
+   "spec": "400ml capacity, graduated borosilicate glass beaker server with precision V-spout pour and sculpted solid wood ring (O-shape) handle. Shipping & customs handled directly by the com",
+   "image": "images/ah02-1797958623726.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:57:10.302Z"
+  },
+  {
    "id": "p1797958454145",
    "sku": "AB037-01",
    "title": "Hammered Gold-Handle Mug (380ml)",
