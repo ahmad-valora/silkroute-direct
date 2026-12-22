@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797950149198",
+   "sku": "AV-GL-10",
+   "title": "800ml Wide-Mouth Glass Coffee Carafe",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch",
+   "spec": "800ml | 13.2×21.2 cm | High-borosilicate glass | High-temp annealed | 24 pcs/ctn | Ind. Rs 762 (shipping handled directly by company)",
+   "image": "images/avgl10-1797950144433.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T14:35:49.198Z"
+  },
+  {
    "id": "p1797947142319",
    "sku": "AV-GL-09",
    "title": "600ml Tall Hourglass Glass Carafe",
