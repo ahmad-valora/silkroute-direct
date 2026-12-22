@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797939531195",
+   "sku": "AV-PO-13",
+   "title": "300ml Silicone-Sleeve Glass Pour-Over Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "300ml capacity | Clear borosilicate glass + heat-resistant ribbed silicone grip sleeve | 60 pcs/ctn | Ind. Rs 667 (shipping handled directly by company)",
+   "image": "images/avpo13-1797939528484.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T11:38:51.196Z"
+  },
+  {
    "id": "p1797935608259",
    "sku": "AV-PO-11",
    "title": "02 Champagne-Gold Cloud Glass Coffee Server",
