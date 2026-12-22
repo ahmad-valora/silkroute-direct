@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797946402276",
+   "sku": "AV-GL-02",
+   "title": "600ml Beech-Handle Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 36,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml | 9.5×14.3 cm | High-borosilicate glass + wood handle | High-temp annealed | 36 pcs/ctn | Ind. Rs 857 (shipping handled directly by company)",
+   "image": "images/avgl02-1797946397753.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T13:33:22.276Z"
+  },
+  {
    "id": "p1797946220615",
    "sku": "AV-GL-01",
    "title": "600ml Wood-Handle Glass Coffee Server",
