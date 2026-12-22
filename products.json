@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797940275796",
+   "sku": "AV-CF-02",
+   "title": "600ml Heat-Resistant Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml capacity | High-borosilicate heat-resistant glass | High-temp annealed finish | 40 pcs/ctn | Ind. Rs 1,428 (shipping handled directly by company)",
+   "image": "images/avcf02-1797940272999.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T11:51:15.796Z"
+  },
+  {
    "id": "p1797940124999",
    "sku": "AV-CF-01",
    "title": "400ml Heat-Resistant Glass Coffee Pot",
