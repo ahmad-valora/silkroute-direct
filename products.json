@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797954804958",
+   "sku": "AV-GL-18",
+   "title": "500ml Wood-Collar Carafe with Flannel Filter",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "500ml incl. flannel cloth filter | 10.5×19 cm | High-borosilicate glass + wood collar | High-temp annealed | 40 pcs/ctn | Ind. Rs 1,333 (shipping handled directly by company)",
+   "image": "images/avgl18-1797954800704.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T15:53:24.958Z"
+  },
+  {
    "id": "p1797954710823",
    "sku": "AV-GL-16",
    "title": "800ml Wood-Collar Carafe with 304 SS Filter",
