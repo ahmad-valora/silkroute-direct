@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797939875629",
+   "sku": "AV-PO-15",
+   "title": "Pour-Over Glass Coffee Server & Dripper (Variant B)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "Borosilicate heat-resistant glass | Premium pour-over series | 60 pcs/ctn | Ind. Rs 1,071 (shipping handled directly by company)",
+   "image": "images/avpo15-1797939872607.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T11:44:35.629Z"
+  },
+  {
    "id": "p1797939730953",
    "sku": "AV-PO-14",
    "title": "our-Over Glass Coffee Carafe (Variant A)",
