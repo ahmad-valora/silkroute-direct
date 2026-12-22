@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797956276815",
+   "sku": "AB05",
+   "title": "Mountain-Base Infuser Glass (270ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB05 on WhatsApp for latest quote & OEM options.",
+   "spec": "270ml capacity, sculpted glacier/mountain interior base, dark wood grip band, fitted glass lid with wooden knob, clear heat-resistant borosilicate glass. Shipping & customs handled",
+   "image": "images/ab05-1797956272677.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:17:56.815Z"
+  },
+  {
    "id": "p1797956060863",
    "sku": "AB04-01",
    "title": "Wood-Handle Espresso Shot Cup (80ml)",
