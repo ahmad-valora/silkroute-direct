@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797959125841",
+   "sku": "AH016",
+   "title": "Iridescent Rainbow Cloud Coffee Pot (300ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH016 for latest quote & OEM options.",
+   "spec": "300ml capacity, vertically fluted electroplated rainbow/iridescent borosilicate cloud server with matching glass lid and curved handle. Shipping & customs handled directly by the c",
+   "image": "images/ah016-1797959122679.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T17:05:25.841Z"
+  },
+  {
    "id": "p1797958977985",
    "sku": "AH08",
    "title": "Emerald Carved Lotus Coffee Pot (600ml)",
