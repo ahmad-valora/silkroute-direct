@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797955851601",
+   "sku": "AB01",
+   "title": "Hammered Amber Pitcher Mug (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB01 on WhatsApp (+92 306 4162585) for latest quote & OEM options.",
+   "spec": "500ml capacity, hammered amber borosilicate glass, matching curved glass handle, heat-resistant design. Shipping & customs handled directly by the company.",
+   "image": "images/ab01-1797955846819.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:10:51.601Z"
+  },
+  {
    "id": "p1797955052024",
    "sku": "AV-GL-21",
    "title": "00ml Glass Carafe with SS Filter",
