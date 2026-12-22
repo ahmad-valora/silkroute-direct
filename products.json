@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797951770295",
+   "sku": "AV-GL-12",
+   "title": "600ml Pressed-Spout Carafe with 304 SS Filter",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml pressed-spout incl. 304 SS filter | 8×20.5 cm | High-borosilicate glass + 304 SS | High-temp annealed | 40 pcs/ctn | Ind. Rs 1,857 (shipping handled directly by company)",
+   "image": "images/avgl12-1797951765987.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T15:02:50.295Z"
+  },
+  {
    "id": "p1797950149198",
    "sku": "AV-GL-10",
    "title": "800ml Wide-Mouth Glass Coffee Carafe",
