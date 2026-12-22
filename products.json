@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797945720684",
+   "sku": "AV-CF-11",
+   "title": "600ml Cloud-Ridged Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml capacity | High-borosilicate heat-resistant glass | High-temp annealed finish | 60 pcs/ctn | Ind. Rs 571 (shipping handled directly by company)",
+   "image": "images/avcf11-1797945717325.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T13:22:00.684Z"
+  },
+  {
    "id": "p1797941216948",
    "sku": "AV-CF-10",
    "title": "360ml Compact Glass Coffee Server",
