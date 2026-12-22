@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797956960076",
+   "sku": "AB030-01",
+   "title": "Gold-Orb Handle Espresso Cup (120ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB030-01 for latest quote & OEM options.",
+   "spec": "120ml capacity, minimalist clear cylindrical borosilicate tasting cup with signature amber/gold spherical glass handle. Shipping & customs handled directly by the company.",
+   "image": "images/ab03001-1797956956233.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:29:20.076Z"
+  },
+  {
    "id": "p1797956824522",
    "sku": "AB029",
    "title": "Sculpted Pine-Tree Glass Mug (500ml)",
