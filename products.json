@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797959542549",
+   "sku": "AH063-01",
+   "title": "Cold-Brew Ice-Drip Tower (600ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH063-01 for latest quote & OEM options.",
+   "spec": "600ml 3-tier glass brewer • Precision drip-flow valve • Rich smooth cold brew. Direct company shipping.",
+   "image": "images/ah06301-1797959540148.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T17:12:22.549Z"
+  },
+  {
    "id": "p1797959419493",
    "sku": "AH018-04",
    "title": "Amber Glass Gooseneck Pour-Over Kettle (650ml)",
