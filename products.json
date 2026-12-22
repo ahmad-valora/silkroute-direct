@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797940555093",
+   "sku": "AV-CF-04",
+   "title": "500ml Borosilicate Glass Coffee Pot",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "500ml capacity | High-borosilicate heat-resistant glass | High-temp annealed finish | 40 pcs/ctn | Ind. Rs 1,800 (shipping handled directly by company)",
+   "image": "images/avcf04-1797940552368.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T11:55:55.093Z"
+  },
+  {
    "id": "p1797940412410",
    "sku": "AV-CF-03",
    "title": "800ml Heat-Resistant Glass Coffee Carafe",
