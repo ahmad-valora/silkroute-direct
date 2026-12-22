@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797956650081",
+   "sku": "AB010-03",
+   "title": "Wavy Pink-Stem Cocktail Glass (340ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB010-03 on WhatsApp for latest quote & OEM options.",
+   "spec": "340ml capacity, contoured clear glass bowl, hand-shaped spiral pink glass stem, translucent green circular foot base. Shipping & customs handled directly by the company.",
+   "image": "images/ab01003-1797956646763.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:24:10.081Z"
+  },
+  {
    "id": "p1797956452486",
    "sku": "AB010-01",
    "title": "Beaded Cobalt-Stem Fluted Glass (360ml)",
