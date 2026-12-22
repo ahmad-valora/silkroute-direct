@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797959665664",
+   "sku": "AH069",
+   "title": "Matte Black Walnut Kettle (580ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH069 for latest quote & OEM options.",
+   "spec": "580ml matte black finish • Angled walnut handle & knob • Precision gooseneck pour. Direct company shipping.",
+   "image": "images/ah069-1797959662731.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T17:14:25.664Z"
+  },
+  {
    "id": "p1797959542549",
    "sku": "AH063-01",
    "title": "Cold-Brew Ice-Drip Tower (600ml)",
