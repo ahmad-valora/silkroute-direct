@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797958454145",
+   "sku": "AB037-01",
+   "title": "Hammered Gold-Handle Mug (380ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch",
+   "spec": "380ml capacity, dimpled/hammered wide-belly clear borosilicate glass mug with warm yellow-gold curved glass handle. Shipping & customs handled directly by the company.",
+   "image": "images/ab03701-1797958450436.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:54:14.145Z"
+  },
+  {
    "id": "p1797956960076",
    "sku": "AB030-01",
    "title": "Gold-Orb Handle Espresso Cup (120ml)",
