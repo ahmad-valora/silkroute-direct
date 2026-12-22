@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797947142319",
+   "sku": "AV-GL-09",
+   "title": "600ml Tall Hourglass Glass Carafe",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml | 8×20.5 cm | High-borosilicate glass | High-temp annealed | 40 pcs/ctn | Ind. Rs 943 (shipping handled directly by company)",
+   "image": "images/avgl09-1797947137404.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T13:45:42.319Z"
+  },
+  {
    "id": "p1797946961983",
    "sku": "AV-GL-08",
    "title": "800ml Fluted Glass Coffee Carafe",
