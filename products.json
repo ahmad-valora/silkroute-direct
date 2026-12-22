@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797941216948",
+   "sku": "AV-CF-10",
+   "title": "360ml Compact Glass Coffee Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 80,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "360ml capacity | High-borosilicate heat-resistant glass | High-temp annealed finish | 80 pcs/ctn | Ind. Rs 524 (shipping handled directly by company)",
+   "image": "images/avcf10-1797941213472.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T12:06:56.948Z"
+  },
+  {
    "id": "p1797941073460",
    "sku": "AV-CF-09",
    "title": "400ml Glass Dripper & Server Coffee Set",
