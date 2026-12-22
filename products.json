@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797940911599",
+   "sku": "AV-CF-06",
+   "title": "600ml Clear Glass Range Server",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "600ml capacity | High-borosilicate heat-resistant glass | High-temp annealed finish | 60 pcs/ctn | Ind. Rs 609 (shipping handled directly by company)",
+   "image": "images/avcf06-1797940908899.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T12:01:51.599Z"
+  },
+  {
    "id": "p1797940686294",
    "sku": "AV-CF-05",
    "title": "600ml Cylindrical Glass Coffee Pot",
