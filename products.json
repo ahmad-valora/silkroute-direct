@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797941073460",
+   "sku": "AV-CF-09",
+   "title": "400ml Glass Dripper & Server Coffee Set",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "400ml capacity | High-borosilicate dripper & sharing server set | High-temp annealed finish | Ind. Rs 1,333 (shipping handled directly by company)",
+   "image": "images/avcf09-1797941071061.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T12:04:33.460Z"
+  },
+  {
    "id": "p1797940911599",
    "sku": "AV-CF-06",
    "title": "600ml Clear Glass Range Server",
