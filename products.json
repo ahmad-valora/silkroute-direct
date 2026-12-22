@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797954710823",
+   "sku": "AV-GL-16",
+   "title": "800ml Wood-Collar Carafe with 304 SS Filter",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "800ml incl. 304 SS filter + wood collar | 13.2×21.2 cm | High-borosilicate glass + 304 SS + wood | High-temp annealed | 24 pcs/ctn | Ind. Rs 2,619 (shipping handled directly by com",
+   "image": "images/avgl16-1797954706499.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T15:51:50.823Z"
+  },
+  {
    "id": "p1797953665169",
    "sku": "AV-GL-15",
    "title": "400ml Wood-Collar Carafe with 304 SS Filter",
