@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797958798961",
+   "sku": "AH05",
+   "title": "Vacuum Siphon Coffee Brewer (600ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH05 for latest quote & OEM options.",
+   "spec": "600ml capacity, classic twin-chamber heat-resistant borosilicate glass siphon brewer with stainless support frame and lower carafe. Shipping & customs handled directly by the compa",
+   "image": "images/ah05-1797958795774.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T16:59:58.961Z"
+  },
+  {
    "id": "p1797958630302",
    "sku": "AH02",
    "title": "Smoke-Gray O-Handle Coffee Server (400ml)",
