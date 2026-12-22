@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1797955052024",
+   "sku": "AV-GL-21",
+   "title": "00ml Glass Carafe with SS Filter",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 48,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch; shipping handled directly by company",
+   "spec": "400ml incl. stainless steel filter | 9.5×14.5 cm | High-borosilicate glass | High-temp annealed | 48 pcs/ctn | Ind. Rs 905 (shipping handled directly by company)",
+   "image": "images/avgl21-1797955046270.jpg",
+   "videoUrl": "",
+   "added": "2026-12-22T15:57:32.024Z"
+  },
+  {
    "id": "p1797954804958",
    "sku": "AV-GL-18",
    "title": "500ml Wood-Collar Carafe with Flannel Filter",
