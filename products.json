@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798044123555",
+   "sku": "JT360",
+   "title": "Anti-Bend Braided Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT360, color (Black/White), and connector variant when ordering.",
+   "spec": "1m 48-braided, anti-bend tail, Black/White. Rs 159–285 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt360-1798044119785.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:42:03.555Z"
+  },
+  {
    "id": "p1798043305949",
    "sku": "JT113",
    "title": "Magnetic Self-Coiling 240W Braided Cable (1m)",
