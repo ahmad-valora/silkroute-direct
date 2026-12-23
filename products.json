@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798028016641",
+   "sku": "JT545",
+   "title": "4-in-1 Retractable 3-Device Charging Cable (1.2m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT545 & wattage for OEM/bulk quote.",
+   "spec": "Rs 939–1,307 (unpacked) • MOQ: Confirm on order • 1.2m TPU + aluminum • Charges 3 devices together, tangle-free reel. Direct company shipping.",
+   "image": "images/jt545-1798028014195.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T12:13:36.641Z"
+  },
+  {
    "id": "p1798027906924",
    "sku": "JT542",
    "title": "4-in-1 240W Retractable Braided Cable (1.2m)",
