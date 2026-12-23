@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798010048762",
+   "sku": "AH030",
+   "title": "Geometric Scale Glass Brewing Pitcher (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH030 for latest quote & OEM options.",
+   "spec": "500ml clear glass carafe • Pink geometric volume markings • Spill-proof black pour lid. Direct company shipping.",
+   "image": "images/ah030-1798010044476.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:14:08.762Z"
+  },
+  {
    "id": "p1798009792003",
    "sku": "AH019",
    "title": "Hourglass Wood-Handle Pour-Over Carafe (600ml)",
