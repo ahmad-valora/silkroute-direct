@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798045911011",
+   "sku": "JT58",
+   "title": "Silicone & Aluminum Alloy Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT58 and connector variant when ordering.",
+   "spec": "1m silicone + aluminum, A-Micro/C/L, 60W C-C, 30W C-L, Black. Rs 149–282 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt58-1798045907853.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:11:51.011Z"
+  },
+  {
    "id": "p1798045742482",
    "sku": "JT432",
    "title": "TPE Embossed Colorful Integrated PD Cable (1m)",
