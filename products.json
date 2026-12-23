@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798037971511",
+   "sku": "JT464",
+   "title": "FrostBraid Silicone Leather-Texture 100W Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT464 & version for OEM/bulk quote.",
+   "spec": "Rs 255–362 (unpacked) • MOQ: Confirm on order • 1m 48-braided + true silicone • Soft leather-like feel (White/Gray/Blue). Direct company shipping.",
+   "image": "images/jt464-1798037967780.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T14:59:31.511Z"
+  },
+  {
    "id": "p1798037881369",
    "sku": "JT480",
    "title": "Magnetic Flat Braided Self-Coiling 100W Cable (1m)",
