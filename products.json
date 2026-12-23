@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798012948559",
+   "sku": "JT562",
+   "title": "2-in-1 100W Braided Dual-Output Fast Charge Cable (1m)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT562 for OEM/bulk quote.",
+   "spec": "Rs 587–637 (unpacked) • MOQ: Confirm on order • 1m braided + aluminum • Dual-device fast charge (100W C / 30W Lightning). Direct company shipping.",
+   "image": "images/jt562-1798012944466.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T08:02:28.560Z"
+  },
+  {
    "id": "p1798012525360",
    "sku": "JT550",
    "title": "Compact 60W SnapCase Cable & Adapter Kit",
