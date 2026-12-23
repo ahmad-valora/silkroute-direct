@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798028156206",
+   "sku": "JT511",
+   "title": "Infinity Mirror 3D LED 100W Braided Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT511 & connector type for OEM/bulk quote.",
+   "spec": "Rs 461–547 (unpacked) • MOQ: Confirm on order • 1m 48-braided + zinc alloy • 3D infinity-mirror LED glow. Direct company shipping.",
+   "image": "images/jt511-1798028153601.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T12:15:56.207Z"
+  },
+  {
    "id": "p1798028016641",
    "sku": "JT545",
    "title": "4-in-1 Retractable 3-Device Charging Cable (1.2m)",
