@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798007881698",
+   "sku": "AL01",
+   "title": "Iridescent Spiral Fluted Dripper (Large / Small)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AL01 for latest quote & OEM options.",
+   "spec": "ainbow iridescent V-cone glass • Spiral ribs for even extraction • Integrated saucer base. Direct company shipping.",
+   "image": "images/al01-1798007878940.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:38:01.698Z"
+  },
+  {
    "id": "p1798007717906",
    "sku": "CW09-02",
    "title": "Bamboo-Lid Coffee Bean Jar with Scoop (1000ml)",
