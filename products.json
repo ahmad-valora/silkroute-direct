@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798048365407",
+   "sku": "JT-YP-57",
+   "title": "3-in-1 Type-C to 3.5mm + Dual Type-C 60W Audio Adapter",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Supports call, music, wire control, and 60W charging. Mention SKU JT-YP-57.",
+   "spec": "0.12m aluminum + TPE, C to 2×C + 3.5mm, 60W, Black. Rs 1,208 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp57-1798048362664.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:52:45.407Z"
+  },
+  {
    "id": "p1798048242759",
    "sku": "JT-YP-",
    "title": "2-in-1 Lightning to Lightning + 3.5mm Audio & Charge Adapter",
