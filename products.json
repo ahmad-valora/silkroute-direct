@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798044677472",
+   "sku": "JT541",
+   "title": "Integrated-Shell Type-C Braided Fast Charging Cable (1m–2m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT541 and wattage (60W/240W) when ordering.",
+   "spec": "1m–2m 48-braided, zinc alloy, Grey. C-C 60W Rs 338 | 240W Rs 438 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt541-1798044674612.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:51:17.472Z"
+  },
+  {
    "id": "p1798044568363",
    "sku": "JT474",
    "title": "2-in-1 Dual Type-C 100W Braided Fast Charging Cable (1m)",
