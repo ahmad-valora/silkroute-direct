@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798009203189",
+   "sku": "AB033-01",
+   "title": "Botanical Fruit Glitter-Handle Mug (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB033-01 for latest quote & OEM options.",
+   "spec": "500ml printed fruit motif glass • Pink shimmer-filled hollow handle • Fun iced drink mug. Direct company shipping.",
+   "image": "images/ab03301-1798009199361.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:00:03.189Z"
+  },
+  {
    "id": "p1798008901572",
    "sku": "AB019",
    "title": "Geometric Double-Wall Tasting Glass (250ml)",
