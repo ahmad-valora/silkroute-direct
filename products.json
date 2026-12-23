@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798048483567",
+   "sku": "JT-YP-103",
+   "title": "2-in-1 3.5mm Male to Type-C + Lightning Audio Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Works with car audio, headphones, and home speakers. Mention SKU JT-YP-103 (P72).",
+   "spec": "1m 48-braided, 3.5mm to C+L, Black. Rs 451 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp103-1798048481067.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:54:43.567Z"
+  },
+  {
    "id": "p1798048365407",
    "sku": "JT-YP-57",
    "title": "3-in-1 Type-C to 3.5mm + Dual Type-C 60W Audio Adapter",
