@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798045613340",
+   "sku": "JT467",
+   "title": "Hermes Orange 48-Braided Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT467, color (Black/Desert Titanium/Orange/Gray), and connector variant when ordering.",
+   "spec": "1m OD4.2mm braided + aluminum, 4 colors. Rs 173–275 (unpacked). MOQ: Confirm on order. Direct company shipping",
+   "image": "images/jt467-1798045609929.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:06:53.340Z"
+  },
+  {
    "id": "p1798045480235",
    "sku": "JT458",
    "title": "In-Mold Orange Series 100W/240W Braided Cable (1m)",
