@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798026058407",
+   "sku": "JT500",
+   "title": "Blue LED Indicator 100W Braided Cable (1m)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT500 & version for OEM/bulk quote.",
+   "spec": "Rs 206–325 (unpacked) • MOQ: Confirm on order • 1m 48-braided + aluminum • Glowing blue power icon (Gray). Direct company shipping.",
+   "image": "images/jt500-1798026055417.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T11:40:58.407Z"
+  },
+  {
    "id": "p1798025818148",
    "sku": "JT511",
    "title": "Infinity Mirror 3D LED 100W Braided Cable (1m)",
