@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798008901572",
+   "sku": "AB019",
+   "title": "Geometric Double-Wall Tasting Glass (250ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB019 for latest quote & OEM options.",
+   "spec": "250ml floating-effect double wall • Diamond-cut silhouette • Heat-insulated luxury glass. Direct company shipping.",
+   "image": "images/ab019-1798008897225.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:55:01.572Z"
+  },
+  {
    "id": "p1798008603930",
    "sku": "AB018",
    "title": "Sculpted Pink Rose Double-Wall Glass (190ml)",
