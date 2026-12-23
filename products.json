@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798010236161",
+   "sku": "AH043",
+   "title": "Crystal-Ripple Textured Coffee Server (500ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH043 for latest quote & OEM options.",
+   "spec": "500ml embossed ripple-wave glass • Sparkling light-catching body • Fitted clear lid. Direct company shipping.",
+   "image": "images/ah043-1798010229535.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:17:16.161Z"
+  },
+  {
    "id": "p1798010048762",
    "sku": "AH030",
    "title": "Geometric Scale Glass Brewing Pitcher (500ml)",
