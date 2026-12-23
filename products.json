@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798010591376",
+   "sku": "AL015",
+   "title": "Amber Ribbed Pour-Over Dripper (Large / Small)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AL015 for latest quote & OEM options.",
+   "spec": "Solid amber fluted V-cone glass • Precision flow channels • Integrated matching saucer. Direct company shipping.",
+   "image": "images/al015-1798010586997.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:23:11.376Z"
+  },
+  {
    "id": "p1798010236161",
    "sku": "AH043",
    "title": "Crystal-Ripple Textured Coffee Server (500ml)",
