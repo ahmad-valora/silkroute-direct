@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798027797535",
+   "sku": "JT493",
+   "title": "Pocket-Loop Retractable 240W Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT493 & version for OEM/bulk quote.",
+   "spec": "Rs 574–604 (unpacked) • MOQ: Confirm on order • 1m flat TPE + zinc hook • Tangle-free pocket reel (Black/White/Blue). Direct company shipping.",
+   "image": "images/jt493-1798027794883.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T12:09:57.535Z"
+  },
+  {
    "id": "p1798027687781",
    "sku": "JT543",
    "title": "180° Rotating 60W Magnetic Type-C Cable (1.2m)",
