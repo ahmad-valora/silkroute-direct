@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798044372081",
+   "sku": "JT289",
+   "title": "Running Lights LED Braided Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT289, color (Black/White), and connector variant when ordering.",
+   "spec": "m 48-braided, running LED lights (5V/9V), Black/White. Rs 352–438 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt289-1798044368245.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:46:12.081Z"
+  },
+  {
    "id": "p1798044262468",
    "sku": "JT517",
    "title": "Built-In Phone Stand Fast Charging Cable (1m)",
