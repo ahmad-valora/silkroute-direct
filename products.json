@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798050136382",
+   "sku": "JT-YP-21",
+   "title": "2-in-1 Type-C to Dual Type-C Audio & Charge Adapter (0.12m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Supports call, music, charge, and wire control. Mention SKU JT-YP-21",
+   "spec": "0.12m braided, C to 2×C (audio+charge), Black/Gray. Rs 461 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp21-1798050133474.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T18:22:16.382Z"
+  },
+  {
    "id": "p1798050026998",
    "sku": "JT-YP-18",
    "title": "Z-Type Type-C to 3.5mm Female Audio Adapter (0.12m)",
