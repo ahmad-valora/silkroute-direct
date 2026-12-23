@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798046556209",
+   "sku": "JT155",
+   "title": "Minimalist Zinc Alloy Braided Data Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT155 and connector variant when ordering.",
+   "spec": "1m braided + zinc alloy, 60W C-C / 30W C-L, Black. Rs 242–358 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt155-1798046551478.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:22:36.209Z"
+  },
+  {
    "id": "p1798046466191",
    "sku": "JT309",
    "title": "Zinc Alloy 106-Core Braided Charging Cable (1m)",
