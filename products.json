@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798047157142",
+   "sku": "JT318",
+   "title": "Transparent Shell Braided Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT318, color (Black/White/Pink/Blue), and variant when ordering.",
+   "spec": "1m braided + aluminum, transparent shell, 4 colors. Rs 173–309 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt318-1798047154048.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:32:37.142Z"
+  },
+  {
    "id": "p1798047056089",
    "sku": "JT239",
    "title": "Transparent Digital Display Fast Charging Cable (1m)",
