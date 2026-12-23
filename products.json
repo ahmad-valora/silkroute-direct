@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798037459982",
+   "sku": "JT300",
+   "title": "Green LED Fast Charge Braided Cable (1m)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT300 & version for OEM/bulk quote.",
+   "spec": "Rs 192–322 (unpacked) • MOQ: Confirm on order • 1m 48-braided + aluminum • Green LED indicator (Black/White). Direct company shipping.",
+   "image": "images/jt300-1798037456667.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T14:50:59.982Z"
+  },
+  {
    "id": "p1798037374809",
    "sku": "JT366",
    "title": "True Silicone Warm LED 100W Cable (1m)",
