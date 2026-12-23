@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798012363898",
+   "sku": "JT546",
+   "title": "All-in-One 60W Snapcase Cable & Card Reader Kit",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — custom retail box packing available on request. Mention SKU JT546 for bulk quotes & OEM options.",
+   "spec": "Rs 906 (unpacked) • MOQ: Confirm on order • 60W Type-C + SD/TF reader + SIM pin • Lightning & USB-A adapters. Direct company shipping.",
+   "image": "images/jt546-1798012359893.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:52:43.898Z"
+  },
+  {
    "id": "p1798010591376",
    "sku": "AL015",
    "title": "Amber Ribbed Pour-Over Dripper (Large / Small)",
