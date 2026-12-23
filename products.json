@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798037374809",
+   "sku": "JT366",
+   "title": "True Silicone Warm LED 100W Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT366 & version for OEM/bulk quote.",
+   "spec": "Rs 226–352 (unpacked) • MOQ: Confirm on order • 1m soft liquid silicone (4.5mm) • Warm LED glow (Gray/White). Direct company shipping.",
+   "image": "images/jt366-1798037369161.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T14:49:34.809Z"
+  },
+  {
    "id": "p1798037280194",
    "sku": "JT539",
    "title": "90° Elbow Gaming LED 240W Cable (1.2m)",
