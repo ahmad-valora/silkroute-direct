@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798009377436",
+   "sku": "AB040-01",
+   "title": "Amber & Cobalt Ribbed Stem Goblet (250ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB040-01 for latest quote & OEM options.",
+   "spec": "250ml color-block amber bowl • Ribbed cobalt-blue stem • Retro-modern dessert & latte glass. Direct company shipping.",
+   "image": "images/ab04001-1798009374802.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:02:57.436Z"
+  },
+  {
    "id": "p1798009203189",
    "sku": "AB033-01",
    "title": "Botanical Fruit Glitter-Handle Mug (500ml)",
