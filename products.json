@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798047651464",
+   "sku": "JT154",
+   "title": "In-Mold 48-Braided Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT154, color, and variant when ordering.",
+   "spec": "1m 48-braided, in-mold, Black/White. Rs 173–315 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt154-1798047645154.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:40:51.464Z"
+  },
+  {
    "id": "p1798047236462",
    "sku": "JT285",
    "title": "Straight 106-Core Braided Fast Charging Cable (1m)",
