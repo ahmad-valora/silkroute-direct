@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798009792003",
+   "sku": "AH019",
+   "title": "Hourglass Wood-Handle Pour-Over Carafe (600ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AH019 for latest quote & OEM options.",
+   "spec": "600ml graduated borosilicate carafe • Metal collar & curved wood handle • Classic specialty coffee silhouette. Direct company shipping.",
+   "image": "images/ah019-1798009788529.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:09:52.003Z"
+  },
+  {
    "id": "p1798009571432",
    "sku": "AB057-02",
    "title": "Fluted Mini Gongfu Tea & Espresso Pitcher (40ml)",
