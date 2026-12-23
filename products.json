@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798042734031",
+   "sku": "JT512",
+   "title": "Digital Display 240W V/A/W Braided Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT512 for OEM/bulk quote.",
+   "spec": "Rs 663 (unpacked) • MOQ: Confirm on order • 1m 48-braided + aluminum • Live W/V/A digital screen (240W C-to-C). Direct company shipping.",
+   "image": "images/jt512-1798042730616.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:18:54.032Z"
+  },
+  {
    "id": "p1798042641558",
    "sku": "JT516",
    "title": "120W Full-Protocol Fast Charge Braided Cable (1m)",
