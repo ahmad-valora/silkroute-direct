@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798046870388",
+   "sku": "JT96",
+   "title": "Digital Wattage Display Braided Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT96 and connector variant when ordering.",
+   "spec": "1m braided + zinc alloy, LED wattage display, 60W/100W/30W, Black. Rs 458–554 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt96-1798046865318.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:27:50.388Z"
+  },
+  {
    "id": "p1798046556209",
    "sku": "JT155",
    "title": "Minimalist Zinc Alloy Braided Data Cable (1m)",
