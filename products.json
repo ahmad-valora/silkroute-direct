@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798037750608",
+   "sku": "JT452",
+   "title": "Ultra-Thin 4.7mm Flat Braided 100W Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT452 & version for OEM/bulk quote.",
+   "spec": "Rs 352–428 (unpacked) • MOQ: Confirm on order • 1m flat braided + zinc alloy • 4.7mm ultra-slim plug (Black/Gray). Direct company shipping.",
+   "image": "images/jt452-1798037744530.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T14:55:50.608Z"
+  },
+  {
    "id": "p1798037459982",
    "sku": "JT300",
    "title": "Green LED Fast Charge Braided Cable (1m)",
