@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798049827066",
+   "sku": "JT-YP-79",
+   "title": "3.5mm Male to 3.5mm Male Braided AUX Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "3.5mm Male to 3.5mm Male Braided AUX Cable (1m)",
+   "spec": "1m 48-braided, 3.5mm M to 3.5mm M, Black/Gray. Rs 149 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp79-1798049821969.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T18:17:07.066Z"
+  },
+  {
    "id": "p1798049693891",
    "sku": "JT-YP-80",
    "title": "Lightning to 3.5mm Female Braided Audio Adapter (0.12m)",
