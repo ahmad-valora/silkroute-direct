@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798045480235",
+   "sku": "JT458",
+   "title": "In-Mold Orange Series 100W/240W Braided Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT458, color (Gray/Black/White/Coffee), and wattage when ordering.",
+   "spec": "1m OD4.0mm braided, 100W Rs 252 | 240W Rs 302 (unpacked). MOQ: 5,000 pcs. Direct company shipping.",
+   "image": "images/jt458-1798045477485.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:04:40.235Z"
+  },
+  {
    "id": "p1798045260832",
    "sku": "JT468",
    "title": "Breathing LED Light Braided Fast Charging Cable (1m)",
