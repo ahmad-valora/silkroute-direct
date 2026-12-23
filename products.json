@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798008052759",
+   "sku": "AL05",
+   "title": "Blue Textured Bubble Dripper (Large / Small)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AL05 for latest quote & OEM options.",
+   "spec": "Embossed droplet blue glass • Curved grip handle • Integrated saucer base. Direct company shipping.",
+   "image": "images/al05-1798008048516.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:40:52.759Z"
+  },
+  {
    "id": "p1798007881698",
    "sku": "AL01",
    "title": "Iridescent Spiral Fluted Dripper (Large / Small)",
