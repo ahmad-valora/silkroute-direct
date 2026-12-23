@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798034794009",
+   "sku": "JT564",
+   "title": "Slim Green LED 60W Braided Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT564 for OEM/bulk quote.",
+   "spec": "Rs 236 (unpacked) • MOQ: Confirm on order • 1m 48-braided + aluminum • Glowing green strip LED (Black/Red). Direct company shipping.",
+   "image": "images/jt564-1798034791138.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T14:06:34.009Z"
+  },
+  {
    "id": "p1798030902672",
    "sku": "JT531",
    "title": "Ultra-Thin Slim 60W Braided Cable (1m)",
