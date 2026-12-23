@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798046153365",
+   "sku": "JT272",
+   "title": "Flat Braided Tangle-Free Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT272, color (Black/White/Pink/Blue/Green), and variant when ordering.",
+   "spec": "1m flat braided + aluminum, 5 colors, 60W C-C / 30W C-L. Rs 156–259 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt272-1798046150514.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:15:53.365Z"
+  },
+  {
    "id": "p1798046002833",
    "sku": "JT466",
    "title": "Heavy-Duty Silicone & Aluminum Data Cable (1m)",
