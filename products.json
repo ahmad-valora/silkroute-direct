@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798008603930",
+   "sku": "AB018",
+   "title": "Sculpted Pink Rose Double-Wall Glass (190ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 58,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB018 for latest quote & OEM options.",
+   "spec": "190ml 3D rose double-wall glass • Sculpted green stem base • Condensation-free gift piece. Direct company shipping.",
+   "image": "images/ab018-1798008600949.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:50:03.930Z"
+  },
+  {
    "id": "p1798008376275",
    "sku": "AL022",
    "title": "Stainless Fine-Mesh Cone Dripper (Large / Small)",
