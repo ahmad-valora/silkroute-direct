@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798007717906",
+   "sku": "CW09-02",
+   "title": "Bamboo-Lid Coffee Bean Jar with Scoop (1000ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU CW09-02 for latest quote & OEM options.",
+   "spec": "1000ml clear glass jar • Sealed bamboo lid • Attached wooden dosing spoon. Direct company shipping.",
+   "image": "images/cw0902-1798007713768.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:35:17.906Z"
+  },
+  {
    "id": "p1797959930925",
    "sku": "CW03-02",
    "title": "Ribbed Walnut-Lid Bean Jar (500ml)",
