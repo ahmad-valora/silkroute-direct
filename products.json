@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798026384225",
+   "sku": "JT546",
+   "title": "All-in-One 60W Snapcase Cable & Card Reader Kit",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — custom retail box packing available on request. Mention SKU JT546 for bulk quotes & OEM options.",
+   "spec": "60W Type-C kit • Built-in SD/TF reader + SIM pin • Lightning & USB-A adapters (Black/White). Unpacked bulk; direct company shipping.",
+   "image": "images/jt546-1798026381086.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T11:46:24.225Z"
+  },
+  {
    "id": "p1798010591376",
    "sku": "AL015",
    "title": "Amber Ribbed Pour-Over Dripper (Large / Small)",
