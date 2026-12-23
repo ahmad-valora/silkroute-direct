@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798050257887",
+   "sku": "JT-YP-22",
+   "title": "2-in-1 Type-C to Type-C + 3.5mm Braided Audio Adapter (0.12m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Supports call, music, charge, and wire control. Mention SKU JT-YP-22.",
+   "spec": "0.12m braided, C to C + 3.5mm, Black/Gray. Rs 537 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp22-1798050254674.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T18:24:17.887Z"
+  },
+  {
    "id": "p1798050136382",
    "sku": "JT-YP-21",
    "title": "2-in-1 Type-C to Dual Type-C Audio & Charge Adapter (0.12m)",
