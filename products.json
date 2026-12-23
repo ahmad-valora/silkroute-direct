@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798047056089",
+   "sku": "JT239",
+   "title": "Transparent Digital Display Fast Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT239 and connector variant when ordering.",
+   "spec": "1m braided + aluminum, LED wattage display, Black. Rs 504–654 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt239-1798047053098.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:30:56.089Z"
+  },
+  {
    "id": "p1798046965499",
    "sku": "JT312",
    "title": "Coiled Spring 4-in-1 Zinc Alloy Data Cable (1.83m)",
