@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798046002833",
+   "sku": "JT466",
+   "title": "Heavy-Duty Silicone & Aluminum Data Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT466 and connector variant when ordering.",
+   "spec": "1m silicone + aluminum, A-Micro/C/L, 60W C-C, 30W C-L, Black. Rs 186–305 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt466-1798046000049.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:13:22.833Z"
+  },
+  {
    "id": "p1798045911011",
    "sku": "JT58",
    "title": "Silicone & Aluminum Alloy Fast Charging Cable (1m)",
