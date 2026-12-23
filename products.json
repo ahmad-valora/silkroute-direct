@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798025139278",
+   "sku": "JT543",
+   "title": "180° Rotating 60W Magnetic Type-C Cable (1.2m)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT543 for OEM/bulk quote.",
+   "spec": "Rs 514 (unpacked) • MOQ: Confirm on order • 1.2m braided + aluminum • 180° swivel tip, dual-sided magnetic 60W C-to-C. Direct company shipping.",
+   "image": "images/jt543-1798025134475.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T11:25:39.278Z"
+  },
+  {
    "id": "p1798024990732",
    "sku": "JT552",
    "title": "Mini Magnetic 240W Braided Short Cable (0.15m)",
