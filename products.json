@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798009571432",
+   "sku": "AB057-02",
+   "title": "Fluted Mini Gongfu Tea & Espresso Pitcher (40ml)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AB057-02 for latest quote & OEM options.",
+   "spec": "40ml vertically ribbed clear glass • Smooth curved spout • Milk, tea & espresso pouring jug. Direct company shipping.",
+   "image": "images/ab05702-1798009567770.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T07:06:11.432Z"
+  },
+  {
    "id": "p1798009377436",
    "sku": "AB040-01",
    "title": "Amber & Cobalt Ribbed Stem Goblet (250ml)",
