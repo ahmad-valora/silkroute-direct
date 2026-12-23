@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798008160249",
+   "sku": "AL021",
+   "title": "Rose-Gold Metal Cone Dripper (Large / Small)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Direct factory sourcing — mention SKU AL021 for latest quote & OEM options.",
+   "spec": "Mirror rose-gold stainless steel • Heat-retaining cone • Wide integrated base. Direct company shipping.",
+   "image": "images/al021-1798008156319.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T06:42:40.249Z"
+  },
+  {
    "id": "p1798008052759",
    "sku": "AL05",
    "title": "Blue Textured Bubble Dripper (Large / Small)",
