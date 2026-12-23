@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798048710565",
+   "sku": "JT-YP-103",
+   "title": "2-in-1 3.5mm Female to Type-C + Lightning Audio Adapter (0.12m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT-YP-103 (P73) when ordering.",
+   "spec": "0.12m 48-braided, 3.5mm F to C+L, Black. Rs 441 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp103-1798048704749.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:58:30.565Z"
+  },
+  {
    "id": "p1798048483567",
    "sku": "JT-YP-103",
    "title": "2-in-1 3.5mm Male to Type-C + Lightning Audio Cable (1m)",
