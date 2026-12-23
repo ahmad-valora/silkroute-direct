@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798046466191",
+   "sku": "JT309",
+   "title": "Zinc Alloy 106-Core Braided Charging Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT309 and connector variant when ordering.",
+   "spec": "1m 48-braided + zinc alloy, 106 copper wires, Black. Rs 285–378 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt309-1798046450880.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:21:06.191Z"
+  },
+  {
    "id": "p1798046355774",
    "sku": "JT301",
    "title": "Zinc Alloy 48-Braided Fast Charging Cable (1m)",
