@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798044810506",
+   "sku": "JT312",
+   "title": "Zinc Alloy 4-in-1 60W Braided Data Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT312 when ordering.",
+   "spec": "1m braided, zinc alloy, 4-in-1 (60W C-C / 30W C-L), Black. Rs 690 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt312-1798044805180.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:53:30.506Z"
+  },
+  {
    "id": "p1798044677472",
    "sku": "JT541",
    "title": "Integrated-Shell Type-C Braided Fast Charging Cable (1m–2m)",
