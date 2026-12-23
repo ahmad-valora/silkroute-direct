@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798026539115",
+   "sku": "JT550",
+   "title": "Compact 60W SnapCase Cable & Adapter Kit",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory price — custom retail box packing available at extra cost. Mention SKU JT550 for bulk & OEM inquiries.",
+   "spec": "60W Type-C cable • USB-A, Micro & Lightning adapters • SIM pin & storage (Black/White). Unpacked bulk; direct company shipping.",
+   "image": "images/jt550-1798026531762.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T11:48:59.115Z"
+  },
+  {
    "id": "p1798026384225",
    "sku": "JT546",
    "title": "All-in-One 60W Snapcase Cable & Card Reader Kit",
