@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798045742482",
+   "sku": "JT432",
+   "title": "TPE Embossed Colorful Integrated PD Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Custom laser logo option available. Mention SKU JT432 and variant when ordering.",
+   "spec": "1m TPE embossed, A-Micro/C/L, 60W C-C, 30W C-L. Rs 86–202 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt432-1798045739397.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T17:09:02.482Z"
+  },
+  {
    "id": "p1798045613340",
    "sku": "JT467",
    "title": "Hermes Orange 48-Braided Fast Charging Cable (1m)",
