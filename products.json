@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798043305949",
+   "sku": "JT113",
+   "title": "Magnetic Self-Coiling 240W Braided Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT113 & version for OEM/bulk quote.",
+   "spec": "Rs 504–637 (unpacked) • MOQ: Confirm on order • 1m braided + aluminum • Snap-together magnetic coil (Black/Gray/Coffee). Direct company shipping.",
+   "image": "images/jt113-1798043301229.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:28:25.949Z"
+  },
+  {
    "id": "p1798043223572",
    "sku": "JT367",
    "title": "LED Auto-Power-Off 60W Braided Cable (1m)",
