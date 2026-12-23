@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798048910226",
+   "sku": "JT-YP-79",
+   "title": "Type-C to 3.5mm Male Braided AUX Audio Cable (1m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Bulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT-YP-79 (P75) when ordering.",
+   "spec": "1m 48-braided, Type-C to 3.5mm M, Black/Gray. Rs 272 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jtyp79-1798048906509.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T18:01:50.226Z"
+  },
+  {
    "id": "p1798048811356",
    "sku": "JT-YP-79",
    "title": "Lightning to 3.5mm Male Braided AUX Audio Cable (1m)",
