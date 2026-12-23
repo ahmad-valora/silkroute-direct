@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798045163438",
+   "sku": "JT229",
+   "title": "5-in-1 Multi-Device 60W Braided Charging Cable (1m / 2m)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "ulk unpacked ex-factory stock; optional custom retail box packing available on request. Mention SKU JT229, length (1m/2m), and color when ordering.",
+   "spec": "48-braided, 5-in-1 (60W C-C), Black/White. 1m Rs 690 | 2m Rs 790 (unpacked). MOQ: Confirm on order. Direct company shipping.",
+   "image": "images/jt229-1798045160205.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T16:59:23.438Z"
+  },
+  {
    "id": "p1798045054346",
    "sku": "JT285",
    "title": "90° Side Elbow Gaming Fast Charging Cable (1m)",
