@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798024655475",
+   "sku": "JT560",
+   "title": "4-in-1 LED Magnetic Display Fast Charge Cable (1m)",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 1000,
+   "unit": "pcs",
+   "bufferNote": "Unpacked bulk ex-factory — custom retail box packing available at extra cost. Mention SKU JT560 & version for OEM/bulk quote.",
+   "spec": "Rs 587–1,015 (unpacked) • MOQ: Confirm on order • 1m 48-braided + aluminum • 4-in-1 A/C to C/Lightning with LED wattage readout. Direct company shipping.",
+   "image": "images/jt560-1798024646188.jpg",
+   "videoUrl": "",
+   "added": "2026-12-23T11:17:35.475Z"
+  },
+  {
    "id": "p1798013354177",
    "sku": "JT559",
    "title": "WattView LED Power Display Braided Cable (1m)",
