@@ -8,8 +8,37 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="SilkRoute Direct" />
-  <meta name="description" content="SilkRoute Direct — Verified China Factory Sourcing for Pakistani Buyers" />
-  <title>SilkRoute Direct — Verified China Factory Sourcing</title>
+  <meta name="description" content="SilkRoute Direct — Direct wholesale sourcing from verified China factories for worldwide &amp; Pakistani buyers. Auto tech, fast-charging cables, audio adapters, and glassware. Pay the factory directly." />
+  <meta name="keywords" content="China factory sourcing, wholesale supplier, bulk orders, mobile cables wholesale, audio adapters, auto tech, glassware wholesale, SilkRoute Direct, direct factory import, Pakistan, worldwide shipping" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ahmad-valora.github.io/silkroute-direct/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SilkRoute Direct" />
+  <meta property="og:title" content="SilkRoute Direct — Verified China Factory Sourcing Worldwide" />
+  <meta property="og:description" content="Source bulk products directly from verified China factories. Pay the factory directly with global &amp; Pakistan shipping." />
+  <meta property="og:url" content="https://ahmad-valora.github.io/silkroute-direct/" />
+  <meta property="og:image" content="https://ahmad-valora.github.io/silkroute-direct/icon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SilkRoute Direct — Verified China Factory Sourcing" />
+  <meta name="twitter:description" content="Direct wholesale sourcing from verified China factories for worldwide &amp; Pakistani buyers." />
+  <meta name="twitter:image" content="https://ahmad-valora.github.io/silkroute-direct/icon.jpg" />
+  <title>SilkRoute Direct — Verified China Factory Sourcing (Worldwide &amp; Pakistan)</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SilkRoute Direct",
+    "url": "https://ahmad-valora.github.io/silkroute-direct/",
+    "logo": "https://ahmad-valora.github.io/silkroute-direct/icon.jpg",
+    "description": "Verified China factory sourcing agent for bulk wholesale orders worldwide and in Pakistan.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+923064162585",
+      "contactType": "sales",
+      "availableLanguage": ["English", "Urdu"]
+    }
+  }
+  </script>
   <link rel="manifest" href="./manifest.json" />
   <link id="app-favicon" rel="icon" type="image/jpeg" href="./icon.jpg" />
   <link id="app-apple-icon" rel="apple-touch-icon" href="./icon.jpg" />
@@ -109,8 +138,11 @@
           </button>
         </nav>
 
-        <!-- Minimal Right Actions (Language + Single Clean Menu Button) -->
+        <!-- Minimal Right Actions (Currency + Language + Single Clean Menu Button) -->
         <div class="flex items-center gap-2 shrink-0">
+          <button id="currency-toggle-btn" type="button" title="Switch currency (PKR / USD)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border border-amber-400/30 bg-amber-400/10 hover:bg-amber-400/20 text-amber-200 transition">
+            PKR
+          </button>
           <button id="lang-toggle-btn" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border border-amber-400/30 bg-amber-400/10 hover:bg-amber-400/20 text-amber-200 transition">
             اردو
           </button>
@@ -447,6 +479,7 @@
               <option>Peshawar</option>
               <option>Gujranwala</option>
               <option>Pakpattan</option>
+              <option value="International / Other">International / Other</option>
             </select>
           </div>
         </div>
@@ -558,12 +591,108 @@
       if (raw) savedQuotes = JSON.parse(raw);
     } catch (e) {}
 
+    // Auto currency: PKR inside Pakistan, USD everywhere else (with live rate + manual toggle)
+    const SRD_FALLBACK_USD_PKR = 276.45;
+    const SRD_RATE_KEY = 'srd_usd_pkr_rate';
+    const SRD_RATE_TS_KEY = 'srd_usd_pkr_ts';
+    const SRD_CUR_KEY = 'srd_currency';
+    const SRD_PKR_REGEX = /(?:PKR|Rs\.?|₨)\s*([\d,]+(?:\.\d{1,2})?)/gi;
+
+    function detectInitialCurrency() {
+      try {
+        const saved = localStorage.getItem(SRD_CUR_KEY);
+        if (saved === 'PKR' || saved === 'USD') return saved;
+        const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '').toLowerCase();
+        return tz === 'asia/karachi' ? 'PKR' : 'USD';
+      } catch (e) {
+        return 'PKR';
+      }
+    }
+
+    function loadSavedUsdPkrRate() {
+      try {
+        const r = parseFloat(localStorage.getItem(SRD_RATE_KEY));
+        if (Number.isFinite(r) && r > 50) return r;
+      } catch (e) {}
+      return SRD_FALLBACK_USD_PKR;
+    }
+
     let state = {
       lang: 'en',
       activeView: 'showroom',
       category: 'All',
-      search: ''
+      search: '',
+      currency: detectInitialCurrency(),
+      usdPkrRate: loadSavedUsdPkrRate()
     };
+
+    function formatUsdFromPkr(pkrVal) {
+      const n = Number(pkrVal);
+      if (!Number.isFinite(n) || n <= 0) return '';
+      const usd = n / (state.usdPkrRate || SRD_FALLBACK_USD_PKR);
+      if (usd >= 100) return '$' + usd.toFixed(0);
+      if (usd >= 0.01) return '$' + usd.toFixed(2);
+      return '$' + usd.toFixed(3);
+    }
+
+    function formatPrice(pkrVal) {
+      const n = Number(pkrVal);
+      if (!Number.isFinite(n) || n <= 0) return '';
+      if (state.currency === 'USD') return formatUsdFromPkr(n);
+      return 'PKR ' + n.toLocaleString('en-PK');
+    }
+
+    function convertPricesInText(text) {
+      const s = String(text ?? '');
+      if (state.currency !== 'USD') return s;
+      return s.replace(SRD_PKR_REGEX, (match, numStr) => {
+        const val = parseFloat(numStr.replace(/,/g, ''));
+        if (!Number.isFinite(val) || val <= 0) return match;
+        return formatUsdFromPkr(val);
+      });
+    }
+
+    function syncCurrencyButton() {
+      const btn = document.getElementById('currency-toggle-btn');
+      if (!btn) return;
+      btn.textContent = state.currency;
+      btn.title = state.currency === 'USD'
+        ? 'Showing USD (Worldwide) — Tap to switch to PKR'
+        : 'Showing PKR (Pakistan) — Tap to switch to USD';
+    }
+
+    async function refreshUsdPkrRate() {
+      try {
+        const ts = parseInt(localStorage.getItem(SRD_RATE_TS_KEY) || '0', 10);
+        if (Date.now() - ts < 24 * 60 * 60 * 1000) return;
+        const res = await fetch('https://open.er-api.com/v6/latest/USD');
+        if (!res.ok) return;
+        const data = await res.json();
+        const r = data && data.rates && Number(data.rates.PKR);
+        if (Number.isFinite(r) && r > 50) {
+          state.usdPkrRate = r;
+          localStorage.setItem(SRD_RATE_KEY, String(r));
+          localStorage.setItem(SRD_RATE_TS_KEY, String(Date.now()));
+          if (state.currency === 'USD') renderProducts();
+        }
+      } catch (e) {}
+    }
+
+    async function verifyCountryCurrency() {
+      try {
+        if (localStorage.getItem(SRD_CUR_KEY)) return;
+        const res = await fetch('https://ipapi.co/country/');
+        if (!res.ok) return;
+        const cc = (await res.text()).trim().toUpperCase();
+        if (cc.length === 2) {
+          const detected = cc === 'PK' ? 'PKR' : 'USD';
+          if (detected !== state.currency) {
+            state.currency = detected;
+            renderAll();
+          }
+        }
+      } catch (e) {}
+    }
 
     function t(key) {
       return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
@@ -734,9 +863,9 @@
               <div>
                 <p class="text-[10px] font-semibold text-amber-300 uppercase tracking-wider">${esc(t('cats')[p.category] || p.category)}</p>
                 <h3 class="text-sm font-bold text-[#F5F2EB] mt-0.5 leading-snug">${esc(p.title)}</h3>
-                <p class="text-[11px] text-zinc-400 mt-1 leading-snug">${esc(p.spec)}</p>
+                <p class="text-[11px] text-zinc-400 mt-1 leading-snug">${esc(convertPricesInText(p.spec))}</p>
               </div>
-              ${p.pricePkr ? `<div class="flex items-center justify-between text-xs font-extrabold bg-[#0B0C0F] border border-amber-400/25 px-2.5 py-1.5 rounded-lg"><span class="text-[10px] text-zinc-400 font-semibold">Wholesale</span><span class="gold-text">PKR ${Number(p.pricePkr).toLocaleString('en-PK')} / ${esc(p.unit)}</span></div>` : ''}
+              ${p.pricePkr ? `<div class="flex items-center justify-between text-xs font-extrabold bg-[#0B0C0F] border border-amber-400/25 px-2.5 py-1.5 rounded-lg"><span class="text-[10px] text-zinc-400 font-semibold">Wholesale</span><span class="gold-text">${esc(formatPrice(p.pricePkr))} / ${esc(p.unit)}</span></div>` : ''}
               <div class="flex items-center justify-between gap-1.5">
                 <div class="flex-1 flex items-center gap-1.5 text-[10px] font-medium text-emerald-300 bg-emerald-500/10 px-2.5 py-1.5 rounded-lg border border-emerald-500/20 truncate">
                   <i data-lucide="shield-check" class="w-3.5 h-3.5 shrink-0"></i>
@@ -844,6 +973,7 @@
       if (headerWa) headerWa.href = waUrl(defaultMsg);
       if (footerWa) footerWa.href = waUrl(defaultMsg);
       applyLanguage();
+      syncCurrencyButton();
       renderDivisionStrip();
       renderCategoryFilters();
       renderProducts();
@@ -857,6 +987,11 @@
     });
     document.querySelectorAll('[data-nav-jump]').forEach(btn => {
       btn.addEventListener('click', () => switchView(btn.dataset.navJump));
+    });
+    document.getElementById('currency-toggle-btn').addEventListener('click', () => {
+      state.currency = state.currency === 'PKR' ? 'USD' : 'PKR';
+      try { localStorage.setItem(SRD_CUR_KEY, state.currency); } catch (e) {}
+      renderAll();
     });
     document.getElementById('lang-toggle-btn').addEventListener('click', () => {
       state.lang = state.lang === 'en' ? 'ur' : 'en';
@@ -914,6 +1049,7 @@
         `Quantity: ${qty} ${p.unit}`,
         `Shop: ${shop}`,
         `City: ${city}`,
+        `Display Currency: ${state.currency}`,
         `Shipping: ${p.shipping}`,
         `Payment Terms: ${payment}`,
         'Please share factory price, MOQ terms & next batch date.'
@@ -1015,6 +1151,8 @@
 const agDateEl = document.getElementById('ag-date');
 if (agDateEl) agDateEl.textContent = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
 loadCatalog();
+refreshUsdPkrRate();
+verifyCountryCurrency();
   </script>
 </body>
 </html>
