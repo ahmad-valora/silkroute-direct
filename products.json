@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798133223171",
+   "sku": "MA-CC-010",
+   "title": "100W Multi-Port Digital Display Car Charger",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "100W total, digital voltage LED, multi-port PD/QC. PKR 457/pc, MOQ 200 (confirm). Direct company shipping.",
+   "image": "images/macc010-1798133219750.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:27:03.171Z"
+  },
+  {
    "id": "p1798132915667",
    "sku": "MA-PB-008",
    "title": "10,000mAh 22.5W Value PD Power Bank (38.5Wh)",
