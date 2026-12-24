@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798133483607",
+   "sku": "MA-CC-001",
+   "title": "38W PD + QC3.0 Dual-Port Fast Car Charger",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "38W PD + QC3.0, DC 12–24V, Type-C cable incl. PKR 487/pc, MOQ 200 (confirm). Direct company shipping.",
+   "image": "images/macc001-1798133480567.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:31:23.607Z"
+  },
+  {
    "id": "p1798133223171",
    "sku": "MA-CC-010",
    "title": "100W Multi-Port Digital Display Car Charger",
