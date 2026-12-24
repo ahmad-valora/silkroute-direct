@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798111980888",
+   "sku": "AT-B72-CAM",
+   "title": "Camera + Wireless CarPlay & Android Auto Adapter",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Camera + wireless CarPlay/AA for wired head units. PKR 9,952/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/atb72cam-1798111978016.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T11:33:00.888Z"
+  },
+  {
    "id": "p1798111884847",
    "sku": "AT-B433-4IN1",
    "title": "4-in-1 Wireless CarPlay & Casting Adapter (Aluminum Alloy)",
