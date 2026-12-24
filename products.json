@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798111438408",
+   "sku": "AT-TAB06-B",
+   "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (ABS Pro Mold)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "ABS private mold, Wi-Fi 6 + BT 5.4, Pro housing. PKR 2,720/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/attab06b-1798111434453.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T11:23:58.408Z"
+  },
+  {
    "id": "p1798111308639",
    "sku": "AT-TAB06-A",
    "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (ABS Compact)",
