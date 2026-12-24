@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798135411395",
+   "sku": "MA-BH-102",
+   "title": "Wireless Bluetooth Stereo Headphones (Lightweight)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Wireless BT stereo headset, cushioned earcups. PKR 1,739/pc, MOQ 60 (confirm). Direct company shipping.",
+   "image": "images/mabh102-1798135408603.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T18:03:31.395Z"
+  },
+  {
    "id": "p1798135307052",
    "sku": "MA-BH-101",
    "title": "Wireless Bluetooth Flip Over-Ear Headphones",
