@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798115545705",
+   "sku": "AT-P701-SCR",
+   "title": "Portable Wireless CarPlay & Android Auto Screen (Compact)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Private mold, Allwinner F133, wireless CarPlay/AA screen. PKR 7,298/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/atp701scr-1798115542047.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T12:32:25.705Z"
+  },
+  {
    "id": "p1798115414606",
    "sku": "AT-G2-BOX",
    "title": "8-Core Android 13 AI Box (4G+64GB / 8G+128GB, SIM/HDMI)",
