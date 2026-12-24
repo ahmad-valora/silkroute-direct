@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798134186307",
+   "sku": "MA-WC-023",
+   "title": "35W Dual-Port Fast Wall Charger Adapter (Yellow)",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Confirm PK plug rating before order. Direct factory sourcing; OEM available.",
+   "spec": "35W USB-A + Type-C super fast, yellow finish. PKR 487/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mawc023-1798134183946.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:43:06.307Z"
+  },
+  {
    "id": "p1798134059265",
    "sku": "MA-WC-027",
    "title": "27W Compact Fast Wall Charger Adapter (White/Silver)",
