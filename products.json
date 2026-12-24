@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798115414606",
+   "sku": "AT-G2-BOX",
+   "title": "8-Core Android 13 AI Box (4G+64GB / 8G+128GB, SIM/HDMI)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "QCM6125 8-Core, Android 13, SIM/TF/HDMI. 64GB PKR 27,866 | 128GB PKR 31,515. MOQ 200. Direct company shipping.",
+   "image": "images/atg2box-1798115410599.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T12:30:14.606Z"
+  },
+  {
    "id": "p1798112162155",
    "sku": "AT-W1-BOX",
    "title": "Aluminum Mirror Android 12 AI Box (16GB / 32GB, HDMI)",
