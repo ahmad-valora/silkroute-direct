@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798134059265",
+   "sku": "MA-WC-027",
+   "title": "27W Compact Fast Wall Charger Adapter (White/Silver)",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Confirm PK plug rating before order. Direct factory sourcing; OEM available.",
+   "spec": "27W fast charge, compact white/silver shell. PKR 472/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mawc027-1798134056721.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:40:59.265Z"
+  },
+  {
    "id": "p1798133950854",
    "sku": "MA-WC-026",
    "title": "45W Dual-Port Fast Wall Adapter (Black & Gold)",
