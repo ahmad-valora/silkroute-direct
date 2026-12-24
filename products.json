@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798112162155",
+   "sku": "AT-W1-BOX",
+   "title": "Aluminum Mirror Android 12 AI Box (16GB / 32GB, HDMI)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "RK3528, Android 12, alloy mirror. 16GB PKR 9,289 | 32GB PKR 11,611. MOQ 200. Direct company shipping.",
+   "image": "images/atw1box-1798112159135.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T11:36:02.155Z"
+  },
+  {
    "id": "p1798112074797",
    "sku": "AT-W32-16G",
    "title": "Android 12 AI Box CarPlay Adapter (2GB+16GB, HDMI)",
