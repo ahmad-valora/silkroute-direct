@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798115658325",
+   "sku": "AT-M51A-MOTO",
+   "title": "Motorcycle & Car Wireless CarPlay Display (1440×720)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Linux, Allwinner V851, 1440×720 HD display, BT, bike/car. PKR 9,952/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/atm51amoto-1798115654243.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T12:34:18.325Z"
+  },
+  {
    "id": "p1798115545705",
    "sku": "AT-P701-SCR",
    "title": "Portable Wireless CarPlay & Android Auto Screen (Compact)",
