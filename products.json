@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798111789224",
+   "sku": "AT-B435-4IN1",
+   "title": "4-in-1 Wireless CarPlay, Android Auto, AirPlay & Miracast",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "4-in-1 CarPlay/AA/AirPlay/Miracast, V553, ABS. PKR 3,317/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/atb4354in1-1798111784832.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T11:29:49.225Z"
+  },
+  {
    "id": "p1798111638569",
    "sku": "AT-B432-2IN1",
    "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (PCTG Mold)",
