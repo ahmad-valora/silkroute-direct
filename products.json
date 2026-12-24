@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798133950854",
+   "sku": "MA-WC-026",
+   "title": "45W Dual-Port Fast Wall Adapter (Black & Gold)",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Confirm PK plug rating before order. Direct factory sourcing; OEM available.",
+   "spec": "45W USB-A + Type-C fast charge, black/gold body. PKR 556/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mawc026-1798133946392.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:39:10.855Z"
+  },
+  {
    "id": "p1798133829508",
    "sku": "MA-WC-020",
    "title": "45W Super Fast Wall Charger Adapter (Black, C-to-C)",
