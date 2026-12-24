@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798115780471",
+   "sku": "AT-TAP10-SCR",
+   "title": "Portable Wireless CarPlay & Android Auto Dashboard Screen",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Allwinner F133, RTOS, iPhone 6+/Android 11+, dashboard. PKR 11,113/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/attap10scr-1798115776304.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T12:36:20.471Z"
+  },
+  {
    "id": "p1798115658325",
    "sku": "AT-M51A-MOTO",
    "title": "Motorcycle & Car Wireless CarPlay Display (1440×720)",
