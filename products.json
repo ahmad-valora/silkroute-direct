@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798132474693",
+   "sku": "MA-PB-004",
+   "title": "10,000mAh 22.5W Power Bank (Built-in Type-C & Lightning)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "10,000mAh 22.5W, built-in Type-C/Lightning. PKR 2,733/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mapb004-1798132470317.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:14:34.693Z"
+  },
+  {
    "id": "p1798132257808",
    "sku": "MA-PB-003",
    "title": "10,000mAh 22.5W Fast Charging Power Bank (PD + USB-A)",
