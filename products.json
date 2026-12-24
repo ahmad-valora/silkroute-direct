@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798135611285",
+   "sku": "MA-BH-104",
+   "title": "Wireless Bluetooth Over-Ear Headset (Retail Box)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Wireless BT over-ear headset, multipack colors. PKR 1,789/pc, MOQ 60 (confirm). Direct company shipping.",
+   "image": "images/mabh104-1798135608094.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T18:06:51.285Z"
+  },
+  {
    "id": "p1798135516524",
    "sku": "MA-BH-103",
    "title": "Wireless Bluetooth Stereo Headphones (Gold Accent)",
