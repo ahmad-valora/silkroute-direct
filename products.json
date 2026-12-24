@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798133829508",
+   "sku": "MA-WC-020",
+   "title": "45W Super Fast Wall Charger Adapter (Black, C-to-C)",
+   "category": "Mobile Accessories",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Confirm PK plug rating before order. Direct factory sourcing; OEM available.",
+   "spec": "45W super fast PD, matte black, C-to-C cable incl. PKR 472/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mawc020-1798133826389.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:37:09.508Z"
+  },
+  {
    "id": "p1798133625200",
    "sku": "MA-CC-005",
    "title": "38W Transparent Full-Protocol Fast Car Charger",
