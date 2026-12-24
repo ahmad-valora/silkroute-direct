@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798132784638",
+   "sku": "MA-PB-007",
+   "title": "10,000mAh 22.5W Slim Fast-Charge Power Bank (38.5Wh)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "10,000mAh 22.5W, 38.5Wh, Type-C PD in/out. PKR 2,484/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mapb007-1798132779535.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:19:44.638Z"
+  },
+  {
    "id": "p1798132620333",
    "sku": "MA-PB-006",
    "title": "10,000mAh 22.5W Compact PD Power Bank (38.5Wh)",
