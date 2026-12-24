@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798111638569",
+   "sku": "AT-B432-2IN1",
+   "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (PCTG Mold)",
+   "category": "Auto Tech",
+   "shipping": "Air (10–15d)",
+   "moq": 200,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Direct factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "PCTG private mold, Wi-Fi 6 + BT 5.4, CarPlay/AA. PKR 3,649/pc, MOQ 200 pcs. Direct company shipping.",
+   "image": "images/atb4322in1-1798111635454.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T11:27:18.569Z"
+  },
+  {
    "id": "p1798111438408",
    "sku": "AT-TAB06-B",
    "title": "2-in-1 Wireless CarPlay & Android Auto Adapter (ABS Pro Mold)",
