@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798132915667",
+   "sku": "MA-PB-008",
+   "title": "10,000mAh 22.5W Value PD Power Bank (38.5Wh)",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 100,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "10,000mAh 22.5W, 38.5Wh, budget PD series. PKR 2,087/pc, MOQ 100 (confirm). Direct company shipping.",
+   "image": "images/mapb008-1798132911967.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T17:21:55.667Z"
+  },
+  {
    "id": "p1798132784638",
    "sku": "MA-PB-007",
    "title": "10,000mAh 22.5W Slim Fast-Charge Power Bank (38.5Wh)",
