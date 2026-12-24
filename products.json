@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798135307052",
+   "sku": "MA-BH-101",
+   "title": "Wireless Bluetooth Flip Over-Ear Headphones",
+   "category": "Mobile Accessories",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "1–2% DOA allowance. Unpacked factory sourcing; custom OEM & SKU inquiry available.",
+   "spec": "Wireless BT over-ear headphones, retail box. PKR 1,739/pc, MOQ 60 (confirm). Direct company shipping.",
+   "image": "images/mabh101-1798135303134.jpg",
+   "videoUrl": "",
+   "added": "2026-12-24T18:01:47.052Z"
+  },
+  {
    "id": "p1798135108547",
    "sku": "MA-PH-Z013",
    "title": "Aluminum Alloy Magnetic Mini Tripod Phone Stand",
