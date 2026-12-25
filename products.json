@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218726723",
+   "sku": "SC-338",
+   "title": "450ml Electric Turkish Coffee Maker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "450ml electric coffee maker pot, 500W, AC220–240V 50/60Hz. PKR 547 unpacked. MOQ: 60 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc338-1798218724061.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:12:06.723Z"
+  },
+  {
    "id": "p1798218618327",
    "sku": "SK-999",
    "title": "1.5L 2-in-1 Juicer & Blender",
