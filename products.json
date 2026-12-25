@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798220406894",
+   "sku": "SC-C009",
+   "title": "Pro Salon Hair Dryer (Actual 1200W)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "Pro salon dryer with nozzle, actual 1200W, AC220–240V 50/60Hz. PKR 2,037 unpacked. MOQ: 40 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scc009-1798220400417.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:40:06.894Z"
+  },
+  {
    "id": "p1798220209138",
    "sku": "SC-C007",
    "title": "1350W High-Speed Hair Dryer",
