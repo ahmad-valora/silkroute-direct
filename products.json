@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798217977871",
+   "sku": "SC-563",
+   "title": "5L Smart Visible Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 3,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "5L visible window touch air fryer, actual 1300W, AC220–240V 50/60Hz. PKR 6,558 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc563-1798217973725.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T16:59:37.871Z"
+  },
+  {
    "id": "p1798217879883",
    "sku": "SC-R407",
    "title": "4L Electric Rice Cooker with Steamer",
