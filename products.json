@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218507210",
+   "sku": "SC-1589-2C",
+   "title": "2L + 1L Heavy-Duty Blender (Dual Cup)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2L mixing + 1L grinding cup, 15 speeds, actual 450W, AC220–240V, CE. PKR 1,789 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc15892c-1798218502424.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:08:27.210Z"
+  },
+  {
    "id": "p1798218409159",
    "sku": "SC-1589-1C",
    "title": "2L Heavy-Duty Blender (Single Cup)",
