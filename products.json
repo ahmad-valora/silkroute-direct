@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798221347272",
+   "sku": "SC-F362",
+   "title": "16\" Solar Remote Stand Fan",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "16\" solar DC fan, copper motor + remote, actual 18–20W, 220–240V. PKR 5,117 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scf362-1798221343934.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:55:47.272Z"
+  },
+  {
    "id": "p1798221262194",
    "sku": "SC-F361",
    "title": "18\" 3-in-1 Mechanical Stand Fan",
