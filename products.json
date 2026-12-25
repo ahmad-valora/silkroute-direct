@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798223090538",
+   "sku": "MD-1908-2",
+   "title": "1L Telescopic Motorized Brush Vacuum",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1L vacuum, telescopic tube + electric brush, actual 500W, 220–240V, CE. PKR 8,347 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/md19082-1798223087473.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T18:24:50.538Z"
+  },
+  {
    "id": "p1798222996916",
    "sku": "MD-1908",
    "title": "1L Corded Stick Vacuum (12kPa)",
