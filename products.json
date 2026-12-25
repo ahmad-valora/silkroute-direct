@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218803665",
+   "sku": "KZG31",
+   "title": "5L Smart Touch Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Photos & test video before dispatch",
+   "spec": "5L touch air fryer, 0–200°C, 30m timer, actual 800W, 220–240V, CE. PKR 3,130 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/kzg31-1798218800241.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:13:23.665Z"
+  },
+  {
    "id": "p1798218726723",
    "sku": "SC-338",
    "title": "450ml Electric Turkish Coffee Maker",
