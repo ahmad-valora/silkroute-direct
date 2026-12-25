@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798217879883",
+   "sku": "SC-R407",
+   "title": "4L Electric Rice Cooker with Steamer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "4L rice cooker, glass lid + steamer, actual 700W, copper cord, 220–240V. PKR 3,378 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scr407-1798217876485.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T16:57:59.883Z"
+  },
+  {
    "id": "p1798217784681",
    "sku": "SC-348",
    "title": "2-in-1 Glass Tea Kettle Set (1.8L + 1.0L)",
