@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218618327",
+   "sku": "SK-999",
+   "title": "1.5L 2-in-1 Juicer & Blender",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.5L 3-speed juicer & blender, actual 300W, AC220–240V 50/60Hz. PKR 1,242 unpacked. MOQ: 10 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sk999-1798218614050.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:10:18.327Z"
+  },
+  {
    "id": "p1798218507210",
    "sku": "SC-1589-2C",
    "title": "2L + 1L Heavy-Duty Blender (Dual Cup)",
