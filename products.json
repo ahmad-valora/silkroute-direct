@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798219395339",
+   "sku": "KK-665",
+   "title": "400W Electric Hand Blender Stick",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 36,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "400W immersion hand blender stick, AC220–240V 50/60Hz, CE. PKR 894 unpacked. MOQ: 36 pcs (1 CTN). Direct company shipping.",
+   "image": "images/kk665-1798219392318.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:23:15.339Z"
+  },
+  {
    "id": "p1798218956670",
    "sku": "KK810",
    "title": "1.8L Plastic Electric Kettle",
