@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798217101554",
+   "sku": "SC-20A",
+   "title": "2.0L Stainless Electric Kettle",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L seamless stainless steel kettle, 1500W, AC220–240V 50/60Hz. PKR 646 unpacked. MOQ: 16 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc20a-1798217098025.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T16:45:01.554Z"
+  },
+  {
    "id": "p1798135708566",
    "sku": "MA-BH-105",
    "title": "Wireless Bluetooth Music Over-Ear Headphones",
