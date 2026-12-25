@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798221147502",
+   "sku": "SC-F360",
+   "title": "18\" Remote Stand Fan (8-Speed)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "18\" aluminum blade fan, remote + 8 speeds, actual 60–70W, 220–240V. PKR 3,428 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scf360-1798221144178.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:52:27.502Z"
+  },
+  {
    "id": "p1798220406894",
    "sku": "SC-C009",
    "title": "Pro Salon Hair Dryer (Actual 1200W)",
