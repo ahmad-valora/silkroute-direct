@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218956670",
+   "sku": "KK810",
+   "title": "1.8L Plastic Electric Kettle",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.8L electric kettle, actual 1500W, AC220–240V 50/60Hz, CE. PKR 1,143 unpacked. MOQ: 24 pcs (1 CTN). Direct company shipping.",
+   "image": "images/kk810-1798218953405.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:15:56.670Z"
+  },
+  {
    "id": "p1798218803665",
    "sku": "KZG31",
    "title": "5L Smart Touch Air Fryer",
