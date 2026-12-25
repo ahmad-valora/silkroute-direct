@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798223197173",
+   "sku": "BSK-BY01",
+   "title": "Portable Carpet & Upholstery Spot Cleaner",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "Carpet spot cleaner, 1.6L/1.5L tanks, 16kPa, actual 800W, 220–240V, CE. PKR 12,023 unpacked. MOQ: 2 pcs (1 CTN). Direct company shipping.",
+   "image": "images/bskby01-1798223194019.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T18:26:37.173Z"
+  },
+  {
    "id": "p1798223090538",
    "sku": "MD-1908-2",
    "title": "1L Telescopic Motorized Brush Vacuum",
