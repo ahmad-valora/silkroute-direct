@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798220209138",
+   "sku": "SC-C007",
+   "title": "1350W High-Speed Hair Dryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 40,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1350W high-speed dryer, magnetic nozzle, actual 1350W, AC220–240V. PKR 1,689 unpacked. MOQ: 40 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scc007-1798220198683.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:36:49.138Z"
+  },
+  {
    "id": "p1798219876538",
    "sku": "SC-C004",
    "title": "950W T-Style Hair Dryer (Concentrator)",
