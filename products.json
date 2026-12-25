@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798217480267",
+   "sku": "SC-8602",
+   "title": "2.0L Stainless Electric Meat Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L steel bowl meat grinder, 800W, 4 curved blades, AC220–240V, CE. PKR 1,192 unpacked. MOQ: 20 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc8602-1798217476580.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T16:51:20.267Z"
+  },
+  {
    "id": "p1798217353163",
    "sku": "NM-8300",
    "title": "0.2L Stainless Spice & Coffee Grinder",
