@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798221736788",
+   "sku": "SC-521",
+   "title": "Solar Outdoor Mosquito Killer Lamp",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "Solar mosquito lamp, 8W/30W, 49.5×65×23 cm, CE certified. PKR 6,210 unpacked. MOQ: 8 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc521-1798221731270.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T18:02:16.788Z"
+  },
+  {
    "id": "p1798221649592",
    "sku": "SC-F365",
    "title": "10\" Remote Stand Fan",
