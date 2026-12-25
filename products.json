@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798221442931",
+   "sku": "SC-F363",
+   "title": "16\" Mechanical Stand Fan (3-Speed)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "16\" iron-mesh stand fan, 3 speeds, actual 40–45W, AC220–240V. PKR 2,633 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scf363-1798221439578.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:57:22.931Z"
+  },
+  {
    "id": "p1798221347272",
    "sku": "SC-F362",
    "title": "16\" Solar Remote Stand Fan",
