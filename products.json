@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798223566021",
+   "sku": "SC-050L",
+   "title": "45L Stainless Wet/Dry Drum Vacuum",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "45L steel drum vacuum, actual 1200W, AC220–240V 50/60Hz. PKR 8,347 unpacked. MOQ: 2 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc050l-1798223563408.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T18:32:46.021Z"
+  },
+  {
    "id": "p1798223474532",
    "sku": "SC-045L",
    "title": "40L Stainless Wet/Dry Drum Vacuum",
