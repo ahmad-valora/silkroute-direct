@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798218097958",
+   "sku": "SC-487-6L",
+   "title": "6L Digital Electric Pressure Cooker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "6L digital pressure cooker, actual 1000W, 510g liner, 220–240V, CE. PKR 8,297 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc4876l-1798218094779.jpg",
+   "videoUrl": "",
+   "added": "2026-12-25T17:01:37.958Z"
+  },
+  {
    "id": "p1798217977871",
    "sku": "SC-563",
    "title": "5L Smart Visible Air Fryer",
