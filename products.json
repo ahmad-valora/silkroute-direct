@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282024912",
+   "sku": "CYM-001",
+   "title": "Handheld Garment Steamer 1500W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W handheld garment steamer, 360ml tank, AC220–240V 50/60Hz, CE. Unpacked: PKR 2,633/pc. MOQ: 10 pcs/ctn. Direct company shipping.",
+   "image": "images/cym001-1798282022111.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:47:04.912Z"
+  },
+  {
    "id": "p1798281930455",
    "sku": "PL-286C",
    "title": "Cordless Detachable-Base Steam Iron 2200W",
