@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286335424",
+   "sku": "SC-15L",
+   "title": "Compact Electric Oven 15L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "640W electric oven (actual 640W), 15L, AC220–240V 50/60Hz, CE. Unpacked: PKR 2,832/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/sc15l-1798286332502.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:58:55.424Z"
+  },
+  {
    "id": "p1798286102180",
    "sku": "SC-1015",
    "title": "Digital-Base Automatic Turkish Coffee Maker",
