@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302753305",
+   "sku": "SC-374",
+   "title": "Electric Pizza & Flat Pancake Pan 34cm",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W pizza/flat pan (actual 1500W), 34cm, AC220–240V. Unpacked: PKR 2,782/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc374-1798302749652.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:32:33.305Z"
+  },
+  {
    "id": "p1798302661231",
    "sku": "SC-206A",
    "title": "Square Electric Frying Pan 30cm",
