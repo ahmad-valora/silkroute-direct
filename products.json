@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798270120355",
+   "sku": "SC-531",
+   "title": "3.0L Touch Digital Meat Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "3.0L glass grinder, 9-key touch display, actual 130W, AC220–240V. PKR 2,633 unpacked. MOQ: 16 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc531-1798270116185.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:28:40.355Z"
+  },
+  {
    "id": "p1798270030767",
    "sku": "SC-433",
    "title": "5.0L Electric Dough Mixer & Chopper",
