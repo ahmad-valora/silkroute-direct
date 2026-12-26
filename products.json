@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798304475522",
+   "sku": "SC-373",
+   "title": "Single-Burner Tempered Glass Gas Stove",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "Single-burner glass gas stove, 365×295mm 6mm glass, 152g/h. Unpacked: PKR 2,087/pc. MOQ: 10 pcs/ctn. Direct company shipping.",
+   "image": "images/sc373-1798304472217.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T17:01:15.523Z"
+  },
+  {
    "id": "p1798304259667",
    "sku": "SC-361",
    "title": "Foldable Pocket Camping Gas Stove",
