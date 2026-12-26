@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798297448273",
+   "sku": "KS-1502",
+   "title": "Wide-Mouth Cold-Press Slow Juicer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2000W slow juicer, 7cm mouth, AC220–240V 50/60Hz, CE. Unpacked: PKR 9,390/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/ks1502-1798297443549.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T15:04:08.273Z"
+  },
+  {
    "id": "p1798297252562",
    "sku": "SC-2027G",
    "title": "8-in-1 Heavy Blender & Food Processor Set",
