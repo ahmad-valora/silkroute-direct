@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798285800817",
+   "sku": "SC-554",
+   "title": "Drip Coffee Maker 1.2L Glass Carafe",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "900W drip coffee maker (actual 900W), 1.2L, 10–12 cups, anti-drip, CE. Unpacked: PKR 2,236/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/sc554-1798285797872.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:50:00.817Z"
+  },
+  {
    "id": "p1798285718259",
    "sku": "CA-757",
    "title": "20-Bar Espresso Machine with Built-in Grinder",
