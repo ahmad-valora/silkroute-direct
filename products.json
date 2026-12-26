@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798295140017",
+   "sku": "MM-503",
+   "title": "Stainless Citrus & Orange Juicer 1L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "600W steel citrus juicer (actual 90W), 1L, AC220–240V, CE. Unpacked: PKR 4,173/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/mm503-1798295134715.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:25:40.017Z"
+  },
+  {
    "id": "p1798295002146",
    "sku": "SC-Y68E",
    "title": "3-in-1 Stainless Steel Blender 1.5L",
