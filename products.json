@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301621558",
+   "sku": "MM-135",
+   "title": "7-Speed Compact Hand Mixer 300W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "300W hand mixer (actual 150W), 7-speed, beaters & hooks. Unpacked: PKR 1,292/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/mm135-1798301618267.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:13:41.559Z"
+  },
+  {
    "id": "p1798301513916",
    "sku": "SC-547D",
    "title": "5-in-1 Hand Blender Set with Milk Frother",
