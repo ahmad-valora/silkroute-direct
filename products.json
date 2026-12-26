@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798303372858",
+   "sku": "SC-379",
+   "title": "Glass Baby Bottle Warmer & Kettle 1.3L (Cream)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W baby bottle warmer (actual 800W), 1.3L, LED touch, AC220–240V. Unpacked: PKR 3,776/pc. MOQ: 8 pcs/ctn. Direct company shipping.",
+   "image": "images/sc379-1798303368767.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:42:52.858Z"
+  },
+  {
    "id": "p1798303156418",
    "sku": "SC-6602",
    "title": "Double-Burner Infrared Radiant Hot Plate 3500W",
