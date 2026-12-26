@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798304057757",
+   "sku": "SC-359",
+   "title": "Electric Charcoal Starter 650W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "650W charcoal starter (actual 1200W), 3–5 min, AC220–240V. Unpacked: PKR 944/pc. MOQ: 16 pcs/ctn. Direct company shipping.",
+   "image": "images/sc359-1798304051840.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:54:17.758Z"
+  },
+  {
    "id": "p1798303856923",
    "sku": "SC-5505",
    "title": "12-Stitch Multifunctional Mini Sewing Machine",
