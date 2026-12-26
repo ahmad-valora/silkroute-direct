@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798273212479",
+   "sku": "SC-395",
+   "title": "6L Matte Black Electric Pressure Cooker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "6L pressure cooker, 304 steel lid, actual 900W, 220–240V, CE/CB. PKR 7,254 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc395-1798273209036.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:20:12.479Z"
+  },
+  {
    "id": "p1798273098299",
    "sku": "SC-R4072",
    "title": "4L Rice Cooker with Steel Steamer (Blue)",
