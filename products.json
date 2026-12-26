@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798281635744",
+   "sku": "PL-388",
+   "title": "Foldable Travel Steam Iron 1000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1000W foldable travel steam iron (actual 1000W), 80ml tank, AC220–240V, CE. Unpacked: PKR 1,640/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/pl388-1798281633077.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:40:35.745Z"
+  },
+  {
    "id": "p1798281523814",
    "sku": "PL-195",
    "title": "Classic Heavy Dry Iron 1000W",
