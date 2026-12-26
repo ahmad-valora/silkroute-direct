@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288271392",
+   "sku": "MS-1811DW",
+   "title": "Wide-View Panoramic Touch Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2000W wide-view air fryer (actual 2000W), 10L (box 15L), touch, CE. Unpacked: PKR 11,228/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/ms1811dw-1798288268736.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:31:11.392Z"
+  },
+  {
    "id": "p1798288149547",
    "sku": "MS-3810D",
    "title": "Side-by-Side Dual-Basket Touch Air Fryer",
