@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798281930455",
+   "sku": "PL-286C",
+   "title": "Cordless Detachable-Base Steam Iron 2200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2200W cordless steam iron (actual 2200W), 420ml tank, AC220–240V, CE. Unpacked: PKR 3,428/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/pl286c-1798281927524.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:45:30.455Z"
+  },
+  {
    "id": "p1798281836581",
    "sku": "PL-280",
    "title": "Red/White Steam Iron 2200W",
