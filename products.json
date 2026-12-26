@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798297006880",
+   "sku": "SC-176",
+   "title": "4-in-1 Juicer, Meat Grinder & Blender Station",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "800W 4-in-1 station (actual 450W), 1L+0.6L+0.5L, 4-speed. Unpacked: PKR 5,217/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc176-1798296999648.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:56:46.880Z"
+  },
+  {
    "id": "p1798296867931",
    "sku": "MM-A58",
    "title": "Centrifugal Whole-Fruit Juicer 1500W",
