@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301115812",
+   "sku": "KK-668",
+   "title": "Stainless-Shaft Hand Blender 400W",
+   "category": "Handmade Glass",
+   "shipping": "Sea (45–55d)",
+   "moq": 36,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "400W steel hand blender (actual 400W), AC220–240V, CE. Unpacked: PKR 1,292/pc. MOQ: 36 pcs/ctn. Direct company shipping.",
+   "image": "images/kk668-1798301111827.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:05:15.813Z"
+  },
+  {
    "id": "p1798297448273",
    "sku": "KS-1502",
    "title": "Wide-Mouth Cold-Press Slow Juicer",
