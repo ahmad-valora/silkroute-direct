@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289848407",
+   "sku": "QLT-168A",
+   "title": "2-Long-Slot White Pop-Up Toaster 1400W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 18,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1400W long-slot toaster (actual 1400W), 6 levels, AC220–240V, CE. Unpacked: PKR 2,186/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/qlt168a-1798289845360.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:57:28.407Z"
+  },
+  {
    "id": "p1798289665959",
    "sku": "QLT-298B",
    "title": "2-Slice Stainless Pop-Up Toaster 750W",
