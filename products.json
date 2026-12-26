@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288967061",
+   "sku": "RB-901",
+   "title": "5-Tray Knob Food Dehydrator 600W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 50,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "600W 5-tray food dehydrator (actual 600W), 35–70°C, AC220–240V, CE. Unpacked: PKR 3,676/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/rb901-1798288963297.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:42:47.061Z"
+  },
+  {
    "id": "p1798288760783",
    "sku": "SC-399",
    "title": "12L Top-Lid Flip-Open Air Fryer (Black/Gold)",
