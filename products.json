@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798303156418",
+   "sku": "SC-6602",
+   "title": "Double-Burner Infrared Radiant Hot Plate 3500W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 3,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W double-burner infrared hot plate, AC220–240V 50/60Hz. Unpacked: PKR 7,999/pc. MOQ: 3 pcs/ctn. Direct company shipping.",
+   "image": "images/sc6602-1798303151849.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:39:16.418Z"
+  },
+  {
    "id": "p1798303063799",
    "sku": "SC-7041",
    "title": "Heavy Flat Commercial-Style Induction Plate",
