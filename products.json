@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289550861",
+   "sku": "QLT-118A",
+   "title": "2-Slice Compact White Pop-Up Toaster 750W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 18,
+   "unit": "pcs",
+   "bufferNote": "",
+   "spec": "750W 2-slice toaster (actual 750W), 6 levels, AC220–240V, CE. Unpacked: PKR 1,490/pc. MOQ: 18 pcs/ctn. Direct company shipping.",
+   "image": "images/qlt118a-1798289547253.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:52:30.861Z"
+  },
+  {
    "id": "p1798289341120",
    "sku": "F-103",
    "title": "Multifunctional 6-Tube Sausage Roller Roaster",
