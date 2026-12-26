@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289341120",
+   "sku": "F-103",
+   "title": "Multifunctional 6-Tube Sausage Roller Roaster",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "550W sausage roaster (actual 550W), 6 tubes, AC220–240V, CE. Unpacked: PKR 4,720/pc. MOQ: 10 pcs/ctn. Direct company shipping.",
+   "image": "images/f103-1798289336875.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:49:01.120Z"
+  },
+  {
    "id": "p1798289227828",
    "sku": "SC-D14",
    "title": "Hot Air Popcorn Maker 1200W",
