@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798270030767",
+   "sku": "SC-433",
+   "title": "5.0L Electric Dough Mixer & Chopper",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "5.0L glass bowl dough mixer, actual 150W, 6325 motor, AC220–240V. PKR 3,130 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc433-1798270027326.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:27:10.768Z"
+  },
+  {
    "id": "p1798269940318",
    "sku": "SC-8602G",
    "title": "2.0L Glass Bowl Meat Grinder (3-Speed)",
