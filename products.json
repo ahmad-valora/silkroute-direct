@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288662651",
+   "sku": "CY-5001-E",
+   "title": "Cream-White Visible-Window Square Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "4200W visible air fryer (actual 1500W), 8L (box 10L), touch, CE. Unpacked: PKR 6,906/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/cy5001e-1798288659644.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:37:42.651Z"
+  },
+  {
    "id": "p1798288550179",
    "sku": "MK-08A",
    "title": "8L Oval Digital Touch Air Fryer",
