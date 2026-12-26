@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798271456142",
+   "sku": "MG05-060",
+   "title": "700W White Electric Meat Mincer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "Electric meat mincer, actual 700W, AC220–240V 50/60Hz, CE. PKR 3,875 unpacked. MOQ: 8 pcs (1 CTN). Direct company shipping.",
+   "image": "images/mg05060-1798271452640.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:50:56.142Z"
+  },
+  {
    "id": "p1798271355914",
    "sku": "SC-903",
    "title": "1.5L 2-in-1 Juicer & Grinder (Black)",
