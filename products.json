@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282218996",
+   "sku": "GNQX-01",
+   "title": "High-Pressure Steam Cleaner 1500W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W steam cleaner (actual 1500W), 1.2L, 5 nozzles, >120°C, AC220–240V. Unpacked: PKR 7,949/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/gnqx01-1798282206253.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:50:18.996Z"
+  },
+  {
    "id": "p1798282117190",
    "sku": "GT-1",
    "title": "Standing Garment Steamer with Hanger 2000W",
