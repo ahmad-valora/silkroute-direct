@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798295002146",
+   "sku": "SC-Y68E",
+   "title": "3-in-1 Stainless Steel Blender 1.5L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1000W 3-in-1 steel blender (actual 350W), 1.5L, 3-speed, CE. Unpacked: PKR 4,422/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/scy68e-1798294994634.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:23:22.146Z"
+  },
+  {
    "id": "p1798294013515",
    "sku": "SC-497",
    "title": "2-in-1 Glass Jar Blender 1.5L",
