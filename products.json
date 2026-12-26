@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798285718259",
+   "sku": "CA-757",
+   "title": "20-Bar Espresso Machine with Built-in Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2000W espresso w/ grinder (actual 1000W), 20-bar, 1.6L, AC220–240V, CE. Unpacked: PKR 30,803/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/ca757-1798285715328.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:48:38.259Z"
+  },
+  {
    "id": "p1798285593030",
    "sku": "CA-737",
    "title": "20-Bar Espresso Coffee Maker 1.6L",
