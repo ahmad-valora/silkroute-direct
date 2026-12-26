@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798296867931",
+   "sku": "MM-A58",
+   "title": "Centrifugal Whole-Fruit Juicer 1500W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W centrifugal juicer, 2-speed, AC220–240V 50/60Hz. Unpacked: PKR 3,031/pc. MOQ: 8 pcs/ctn. Direct company shipping.",
+   "image": "images/mma58-1798296862600.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:54:27.931Z"
+  },
+  {
    "id": "p1798296759871",
    "sku": "SC-806",
    "title": "Compact Electric Citrus Juicer 700ml",
