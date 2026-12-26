@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286102180",
+   "sku": "SC-1015",
+   "title": "Digital-Base Automatic Turkish Coffee Maker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 32,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "400W digital Turkish coffee maker, 450ml, AC220–240V 50/60Hz. Unpacked: PKR 2,385/pc. MOQ: 32 pcs/ctn. Direct company shipping.",
+   "image": "images/sc1015-1798286099146.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:55:02.180Z"
+  },
+  {
    "id": "p1798286001421",
    "sku": "SC-1014",
    "title": "Dual-Pot Automatic Turkish Coffee Maker 0.9L",
