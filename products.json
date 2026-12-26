@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798271355914",
+   "sku": "SC-903",
+   "title": "1.5L 2-in-1 Juicer & Grinder (Black)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.5L 4-speed 2-in-1 juicer, actual 300W, AC220–240V, CE. PKR 2,037 unpacked. MOQ: 10 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc903-1798271353076.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:49:15.914Z"
+  },
+  {
    "id": "p1798271276597",
    "sku": "JU-5000",
    "title": "300ml Dual-Battery USB Juice Cup",
