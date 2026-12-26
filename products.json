@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798273098299",
+   "sku": "SC-R4072",
+   "title": "4L Rice Cooker with Steel Steamer (Blue)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "4L rice cooker + steel steamer, copper cord, actual 700W, 220–240V. PKR 4,273 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping",
+   "image": "images/scr4072-1798273095470.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:18:18.300Z"
+  },
+  {
    "id": "p1798272995176",
    "sku": "SC-R4071",
    "title": "4L Sealed-Lid Electric Rice Cooker (Blue)",
