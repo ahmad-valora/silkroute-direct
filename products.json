@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798268092931",
+   "sku": "A1-1",
+   "title": "12V Corded Car Air Pump (150 PSI)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 42,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "150 PSI corded air pump, 12V car socket, no battery, 19L/min, CE. PKR 1,590 unpacked. MOQ: 42 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a11-1798268089174.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T06:54:52.931Z"
+  },
+  {
    "id": "p1798267990833",
    "sku": "A1",
    "title": "Cordless Car Air Pump (150 PSI, 4000mAh)",
