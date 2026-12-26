@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286434541",
+   "sku": "SC-38L",
+   "title": "Family Electric Oven 38L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W electric oven (actual 1500W), 38L, AC220–240V 50/60Hz, CE. Unpacked: PKR 6,012/pc. MOQ: 1 pc/ctn. Direct company shipping.",
+   "image": "images/sc38l-1798286431312.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:00:34.541Z"
+  },
+  {
    "id": "p1798286335424",
    "sku": "SC-15L",
    "title": "Compact Electric Oven 15L",
