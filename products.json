@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798281523814",
+   "sku": "PL-195",
+   "title": "Classic Heavy Dry Iron 1000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1000W heavy dry iron (actual 1000W), AC220–240V 50/60Hz, CE. Unpacked: PKR 1,242/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/pl195-1798281520523.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:38:43.814Z"
+  },
+  {
    "id": "p1798274135612",
    "sku": "SC-868",
    "title": "Dry Electric Iron 1200W",
