@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798270845723",
+   "sku": "SC-8502",
+   "title": "2.0L 5-Speed Stainless Meat Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L steel bowl grinder, 5 speeds, actual 300W, 4 blades, 220–240V, CE. PKR 1,391 unpacked. MOQ: 20 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc8502-1798270839264.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:40:45.723Z"
+  },
+  {
    "id": "p1798270745505",
    "sku": "SC-8202",
    "title": "2.0L Green-Trim Stainless Meat Grinder",
