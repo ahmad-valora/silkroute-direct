@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798281728853",
+   "sku": "PL-118",
+   "title": "Gold/Black Dry & Steam Iron 2000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2000W dry/steam iron (actual 2000W), 160ml tank, AC220–240V, CE. Unpacked: PKR 1,689/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/pl118-1798281724856.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:42:08.853Z"
+  },
+  {
    "id": "p1798281635744",
    "sku": "PL-388",
    "title": "Foldable Travel Steam Iron 1000W",
