@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286633372",
+   "sku": "SC-441",
+   "title": "Large Electric Oven 60L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 1,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1600W electric oven (actual 1600W), 60L, AC220–240V 50/60Hz, CE. Unpacked: PKR 9,539/pc. MOQ: 1 pc/ctn. Direct company shipping.  Buffer note:",
+   "image": "images/sc441-1798286630605.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:03:53.372Z"
+  },
+  {
    "id": "p1798286547722",
    "sku": "SC-50L",
    "title": "50L 2-in-1 Electric Oven with Dual Hot Plates",
