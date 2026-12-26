@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301908248",
+   "sku": "MM-133A",
+   "title": "Hand Mixer with 2L Stainless Bowl",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "260W bowl mixer (actual 150W), 2L steel bowl, 5-speed, CE. Unpacked: PKR 1,490/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/mm133a-1798301901122.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:18:28.248Z"
+  },
+  {
    "id": "p1798301734861",
    "sku": "RDL612",
    "title": "5-Speed Red/Black Stainless Hand Mixer",
