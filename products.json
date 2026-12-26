@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288030914",
+   "sku": "SC-421",
+   "title": "18L Front-Door Touch Air Fryer Oven",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2800W air fryer oven, 18L, glass door, touch, AC220–240V. Unpacked: PKR 8,595/pc. MOQ: 4 pcs/ctn. Direct company shipping",
+   "image": "images/sc421-1798288027908.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:27:10.914Z"
+  },
+  {
    "id": "p1798287901894",
    "sku": "SC-408",
    "title": "5L + 7L Vertical Dual-Basket Air Fryer (12L)",
