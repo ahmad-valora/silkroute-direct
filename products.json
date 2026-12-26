@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798304259667",
+   "sku": "SC-361",
+   "title": "Foldable Pocket Camping Gas Stove",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 50,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "Foldable card-type camping stove, piezo, 152g/h. Unpacked: PKR 646/pc. MOQ: 50 pcs/ctn. Direct company shipping.",
+   "image": "images/sc361-1798304254964.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:57:39.667Z"
+  },
+  {
    "id": "p1798304165080",
    "sku": "SC-360",
    "title": "Portable Butane Gas Camping Stove",
