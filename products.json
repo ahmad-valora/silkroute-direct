@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798297137759",
+   "sku": "SC-415C",
+   "title": "3-in-1 Heavy-Duty Timer Blender 2.5L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "10000W 3-in-1 timer blender (actual 350W), 2.5L, 3 jars. Unpacked: PKR 4,173/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/sc415c-1798297132638.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:58:57.759Z"
+  },
+  {
    "id": "p1798297006880",
    "sku": "SC-176",
    "title": "4-in-1 Juicer, Meat Grinder & Blender Station",
