@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286001421",
+   "sku": "SC-1014",
+   "title": "Dual-Pot Automatic Turkish Coffee Maker 0.9L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 15,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "800W dual-pot Turkish coffee maker, 900ml, AC220–240V 50/60Hz. Unpacked: PKR 4,074/pc. MOQ: 15 pcs/ctn. Direct company shipping.",
+   "image": "images/sc1014-1798285998547.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:53:21.421Z"
+  },
+  {
    "id": "p1798285899608",
    "sku": "SC-355",
    "title": "Glass Turkish Coffee Maker 0.5L",
