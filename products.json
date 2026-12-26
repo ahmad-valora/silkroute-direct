@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798285467891",
+   "sku": "SC-206",
+   "title": "3-in-1 Breakfast Maker (12L Oven + Coffee + Pan)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2800W 3-in-1 breakfast maker (actual 800W), 12L oven, AC220–240V, CE. Unpacked: PKR 4,074/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc206-1798285465082.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:44:27.891Z"
+  },
+  {
    "id": "p1798282861997",
    "sku": "ET-3108A",
    "title": "2-Slice Triangle Sandwich Maker 750W",
