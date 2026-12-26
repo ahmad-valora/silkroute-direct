@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798271670050",
+   "sku": "SC-463",
+   "title": "1000W All-Stainless Meat Mincer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "All stainless steel meat mincer, 1000W, 7620 motor, 220–240V. PKR 7,055 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc463-1798271664323.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:54:30.050Z"
+  },
+  {
    "id": "p1798271561495",
    "sku": "MG11-100",
    "title": "900W Black Handle Electric Meat Mincer",
