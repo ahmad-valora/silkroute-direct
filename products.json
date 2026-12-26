@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302962649",
+   "sku": "SC-7039",
+   "title": "Wood-Grain Infrared Radiant Hot Plate 3500W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W radiant infrared hot plate, single-burner, AC220–240V. Unpacked: PKR 3,031/pc. MOQ: 8 pcs/ctn. Direct company shipping.",
+   "image": "images/sc7039-1798302958707.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:36:02.649Z"
+  },
+  {
    "id": "p1798302863211",
    "sku": "SC-6603",
    "title": "Single-Burner Induction Hot Plate 2000W",
