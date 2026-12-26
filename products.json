@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272995176",
+   "sku": "SC-R4071",
+   "title": "4L Sealed-Lid Electric Rice Cooker (Blue)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "4L sealed-lid rice cooker, copper cord, actual 700W, 220–240V. PKR 4,620 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/scr4071-1798272991397.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:16:35.176Z"
+  },
+  {
    "id": "p1798272908594",
    "sku": "SC-383",
    "title": "6L Digital Touch Electric Rice Cooker",
