@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798269125083",
+   "sku": "A7-1",
+   "title": "Dual-Display Cordless Inflator (Compact)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 32,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "150 PSI cordless pump + power bank, 2×2000mAh, Type-C + USB out. PKR 2,484 unpacked. MOQ: 32 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a71-1798269121979.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:12:05.083Z"
+  },
+  {
    "id": "p1798269027294",
    "sku": "A7",
    "title": "Dual-Use Pistol Air Pump (Cordless + 12V Cord)",
