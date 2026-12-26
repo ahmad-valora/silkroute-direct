@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272291289",
+   "sku": "SC-353",
+   "title": "1.0L Gooseneck Pour-Over Kettle (Black)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.0L gooseneck glass kettle, actual 1500W, 220–240V, CE. PKR 1,739 unpacked. MOQ: 12 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc353-1798272288024.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:04:51.289Z"
+  },
+  {
    "id": "p1798272194474",
    "sku": "SC-305",
    "title": "1.8L Infuser Glass Tea Kettle",
