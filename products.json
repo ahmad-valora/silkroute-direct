@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798274135612",
+   "sku": "SC-868",
+   "title": "Dry Electric Iron 1200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1200W dry iron (actual 1200W), AC220–240V 50/60Hz, CE. Unpacked: PKR 1,242/pc. MOQ: 20 pcs/ctn. Direct company shipping.  Buffer note:",
+   "image": "images/sc868-1798274127553.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:35:35.612Z"
+  },
+  {
    "id": "p1798273517958",
    "sku": "SC-489-15L",
    "title": "15L XL Commercial Electric Pressure Cooker",
