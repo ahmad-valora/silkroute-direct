@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798296759871",
+   "sku": "SC-806",
+   "title": "Compact Electric Citrus Juicer 700ml",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "45W citrus juicer (actual 25W), 700ml, AC220–240V, CE. Unpacked: PKR 1,242/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/sc806-1798296755771.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T14:52:39.871Z"
+  },
+  {
    "id": "p1798295140017",
    "sku": "MM-503",
    "title": "Stainless Citrus & Orange Juicer 1L",
