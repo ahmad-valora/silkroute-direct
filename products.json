@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798271943103",
+   "sku": "SC-301",
+   "title": "2.0L Blue-LED Glass Electric Kettle",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L seamless glass kettle, 1500W, AC220–240V 50/60Hz. PKR 994 unpacked. MOQ: 12 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc301-1798271939824.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:59:03.104Z"
+  },
+  {
    "id": "p1798271670050",
    "sku": "SC-463",
    "title": "1000W All-Stainless Meat Mincer",
