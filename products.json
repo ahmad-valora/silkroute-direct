@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282668523",
+   "sku": "SC-5503",
+   "title": "Large Dial Panini Grill Press 1600W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 5,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1600W large panini maker, temp dial, 180° open, AC220–240V. Unpacked: PKR 4,819/pc. MOQ: 5 pcs/ctn. Direct company shipping.",
+   "image": "images/sc5503-1798282665745.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:57:48.523Z"
+  },
+  {
    "id": "p1798282541097",
    "sku": "SC-5501",
    "title": "Flat 180° Panini Press & Grill 1000W",
