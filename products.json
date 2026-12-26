@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302460637",
+   "sku": "SC-201",
+   "title": "Double-Layer Electric Cooking Pot 26cm",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1000W double-layer cooker, 26cm (box 20cm), AC220–240V. Unpacked: PKR 2,087/pc. MOQ: 16 pcs/ctn. Direct company shipping.",
+   "image": "images/sc201-1798302456603.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:27:40.638Z"
+  },
+  {
    "id": "p1798302352736",
    "sku": "SC-549",
    "title": "2-Tier Stainless Electric Cooking & Steaming Pot 34cm",
