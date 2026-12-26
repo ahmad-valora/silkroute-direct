@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282861997",
+   "sku": "ET-3108A",
+   "title": "2-Slice Triangle Sandwich Maker 750W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "750W triangle sandwich maker (actual 750W), AC220–240V, CE. Unpacked: PKR 1,789/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/et3108a-1798282859344.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:01:01.997Z"
+  },
+  {
    "id": "p1798282773680",
    "sku": "YL-7002C",
    "title": "2-Slice Deep Waffle Maker 750W",
