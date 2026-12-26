@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301995672",
+   "sku": "SC-8801",
+   "title": "Touch-Screen 8L Dough Kneading Machine",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3300W dough kneader (actual 800W), 8L, 6-speed, touch, CE. Unpacked: PKR 6,260/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc8801-1798301992033.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:19:55.672Z"
+  },
+  {
    "id": "p1798301908248",
    "sku": "MM-133A",
    "title": "Hand Mixer with 2L Stainless Bowl",
