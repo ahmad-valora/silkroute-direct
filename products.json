@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288390134",
+   "sku": "MK-66A",
+   "title": "Compact White Digital Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1200W white digital air fryer, 4L (box 6L), touch, AC220–240V, CE. Unpacked: PKR 4,720/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/mk66a-1798288387249.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:33:10.134Z"
+  },
+  {
    "id": "p1798288271392",
    "sku": "MS-1811DW",
    "title": "Wide-View Panoramic Touch Air Fryer",
