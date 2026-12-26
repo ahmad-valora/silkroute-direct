@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288550179",
+   "sku": "MK-08A",
+   "title": "8L Oval Digital Touch Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1500W oval air fryer (actual 1500W), 8L, touch, AC220–240V, CE. Unpacked: PKR 6,260/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/mk08a-1798288546821.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:35:50.179Z"
+  },
+  {
    "id": "p1798288390134",
    "sku": "MK-66A",
    "title": "Compact White Digital Air Fryer",
