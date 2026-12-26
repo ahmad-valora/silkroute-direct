@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289665959",
+   "sku": "QLT-298B",
+   "title": "2-Slice Stainless Pop-Up Toaster 750W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 18,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "750W stainless 2-slice toaster (actual 750W), 6 levels, CE. Unpacked: PKR 1,590/pc. MOQ: 18 pcs/ctn. Direct company shipping.",
+   "image": "images/qlt298b-1798289663058.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:54:25.959Z"
+  },
+  {
    "id": "p1798289550861",
    "sku": "QLT-118A",
    "title": "2-Slice Compact White Pop-Up Toaster 750W",
