@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289227828",
+   "sku": "SC-D14",
+   "title": "Hot Air Popcorn Maker 1200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1200W hot air popcorn maker (actual 1200W), 3 min, AC220–240V. Unpacked: PKR 1,838/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/scd14-1798289224693.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:47:07.828Z"
+  },
+  {
    "id": "p1798289096274",
    "sku": "RB-912",
    "title": "5-Tray Digital Touch Food Dehydrator 1000W",
