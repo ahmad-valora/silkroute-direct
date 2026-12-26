@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289969963",
+   "sku": "QLT-318A",
+   "title": "4-Slice Stainless/Black Pop-Up Toaster 1400W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1400W 4-slice toaster (actual 1400W), 6 levels, AC220–240V, CE. Unpacked: PKR 2,882/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/qlt318a-1798289967076.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:59:29.963Z"
+  },
+  {
    "id": "p1798289848407",
    "sku": "QLT-168A",
    "title": "2-Long-Slot White Pop-Up Toaster 1400W",
