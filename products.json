@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288149547",
+   "sku": "MS-3810D",
+   "title": "Side-by-Side Dual-Basket Touch Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 50,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2200W dual-basket (actual 2200W), 5L+5L (box 7.5L+7.5L), touch, CE. Unpacked: PKR 12,520/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/ms3810d-1798288146144.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:29:09.547Z"
+  },
+  {
    "id": "p1798288030914",
    "sku": "SC-421",
    "title": "18L Front-Door Touch Air Fryer Oven",
