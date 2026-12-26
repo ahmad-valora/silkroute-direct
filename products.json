@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272490458",
+   "sku": "SC-314",
+   "title": "2-in-1 Keep-Warm Tea Kettle Set (65°C)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 15,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.2L+2.5L tea kettle set, 65°C keep-warm, actual 1500W, CE. PKR 2,037 unpacked. MOQ: 15 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc314-1798272481561.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:08:10.458Z"
+  },
+  {
    "id": "p1798272411625",
    "sku": "SC-266",
    "title": "2-in-1 Steel Kettle & Glass Teapot Set",
