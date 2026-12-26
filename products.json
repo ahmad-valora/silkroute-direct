@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301385159",
+   "sku": "SC-466D",
+   "title": "4-in-1 Heavy Hand Blender Set 1200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1200W 4-in-1 hand blender (actual 1200W), chopper, whisk, cup, CE. Unpacked: PKR 3,428/pc. MOQ: 12 pcs/ctn. Direct company shipping.",
+   "image": "images/sc466d-1798301379189.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:09:45.159Z"
+  },
+  {
    "id": "p1798301257111",
    "sku": "SC-466",
    "title": "Heavy-Duty Pure-Copper Hand Blender 1200W",
