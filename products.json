@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302545739",
+   "sku": "SC-208",
+   "title": "Mini Electric Pot with Steel Steamer 18cm",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 36,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "450W mini pot w/ steamer (actual 450W), 18cm, AC220–240V. Unpacked: PKR 894/pc. MOQ: 36 pcs/ctn. Direct company shipping.",
+   "image": "images/sc208-1798302541942.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:29:05.739Z"
+  },
+  {
    "id": "p1798302460637",
    "sku": "SC-201",
    "title": "Double-Layer Electric Cooking Pot 26cm",
