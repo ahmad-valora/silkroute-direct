@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798304165080",
+   "sku": "SC-360",
+   "title": "Portable Butane Gas Camping Stove",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "Portable butane gas stove, piezo ignition, 152g/h. Unpacked: PKR 1,391/pc. MOQ: 10 pcs/ctn. Direct company shipping.",
+   "image": "images/sc360-1798304160368.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:56:05.080Z"
+  },
+  {
    "id": "p1798304057757",
    "sku": "SC-359",
    "title": "Electric Charcoal Starter 650W",
