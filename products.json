@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798267990833",
+   "sku": "A1",
+   "title": "Cordless Car Air Pump (150 PSI, 4000mAh)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 42,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "150 PSI dual-display air pump + power bank, 2×2000mAh, Type-C, CE. PKR 2,236 unpacked. MOQ: 42 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a1-1798267987042.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T06:53:10.833Z"
+  },
+  {
    "id": "p1798223566021",
    "sku": "SC-050L",
    "title": "45L Stainless Wet/Dry Drum Vacuum",
