@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798281836581",
+   "sku": "PL-280",
+   "title": "Red/White Steam Iron 2200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2200W steam iron (actual 2200W), 350ml tank, AC220–240V 50/60Hz, CE. Unpacked: PKR 2,236/pc. MOQ: 16 pcs/ctn. Direct company shipping.",
+   "image": "images/pl280-1798281833252.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:43:56.581Z"
+  },
+  {
    "id": "p1798281728853",
    "sku": "PL-118",
    "title": "Gold/Black Dry & Steam Iron 2000W",
