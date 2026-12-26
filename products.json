@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798268293834",
+   "sku": "A3-1",
+   "title": "Dual-Display Cordless Tire Inflator (Square Keys)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 32,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "150 PSI cordless pump + power bank, 2×2000mAh, Type-C + USB out. PKR 2,484 unpacked. MOQ: 32 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a31-1798268290010.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T06:58:13.834Z"
+  },
+  {
    "id": "p1798268183199",
    "sku": "A3",
    "title": "Dual-Display Cordless Tire Inflator (Round Keys)",
