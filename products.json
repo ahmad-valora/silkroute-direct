@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282474587",
+   "sku": "SC-017",
+   "title": "Electric Crepe & Pancake Maker 800W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "800W non-stick crepe/pancake maker, AC220–240V 50/60Hz. Unpacked: PKR 1,789/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/sc017-1798282471469.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:54:34.587Z"
+  },
+  {
    "id": "p1798282218996",
    "sku": "GNQX-01",
    "title": "High-Pressure Steam Cleaner 1500W",
