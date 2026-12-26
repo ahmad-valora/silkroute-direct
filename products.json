@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798270653273",
+   "sku": "SC-552-5",
+   "title": "5.0L Matte Black Steel Meat Grinder",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 16,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "5.0L steel bowl grinder, 3 speeds, actual 350W, 4 blades, 220–240V, CE. PKR 1,888 unpacked. MOQ: 16 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc5525-1798270649572.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:37:33.273Z"
+  },
+  {
    "id": "p1798270492269",
    "sku": "SC-506",
    "title": "0.6L Mini Glass Food & Garlic Chopper",
