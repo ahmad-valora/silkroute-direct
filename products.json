@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798287110215",
+   "sku": "SC-458",
+   "title": "Large Touch Slush & Frozen Drink Machine 2L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "220W slush machine (actual 220W), 2L, touch, 15–45m, CE. Unpacked: PKR 31,548/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/sc458-1798287107244.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:11:50.215Z"
+  },
+  {
    "id": "p1798287000720",
    "sku": "SC-457",
    "title": "Touch Slush & Frozen Drink Machine 1.5L",
