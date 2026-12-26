@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798287789429",
+   "sku": "SC-438",
+   "title": "12L Dual-Heating Visible Touch Air Fryer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W dual-heating air fryer (actual 2050W), 12L, touch, CE. Unpacked: PKR 9,340/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/sc438-1798287784302.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:23:09.429Z"
+  },
+  {
    "id": "p1798287661965",
    "sku": "KW-288-8",
    "title": "12L Glass Convection Air Fryer Oven",
