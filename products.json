@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798304747113",
+   "sku": "SC-476",
+   "title": "6-Egg Electric Steam Cooker 200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "200W 6-egg cooker (actual 200W), AC220–240V 50/60Hz. Unpacked: PKR 1,490/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/sc476-1798304743328.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T17:05:47.113Z"
+  },
+  {
    "id": "p1798304585454",
    "sku": "SC-372",
    "title": "Double-Burner Tempered Glass Gas Stove",
