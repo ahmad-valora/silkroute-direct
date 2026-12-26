@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272411625",
+   "sku": "SC-266",
+   "title": "2-in-1 Steel Kettle & Glass Teapot Set",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L steel kettle + glass teapot base, 1800W, AC220–240V. PKR 1,838 unpacked. MOQ: 12 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc266-1798272407778.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:06:51.626Z"
+  },
+  {
    "id": "p1798272291289",
    "sku": "SC-353",
    "title": "1.0L Gooseneck Pour-Over Kettle (Black)",
