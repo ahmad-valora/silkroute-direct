@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286815603",
+   "sku": "SC-437",
+   "title": "Stainless Bullet Ice Maker 1.3L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "85W stainless ice maker (actual 85W), 1.3L, 9 pcs/8–10m, CE. Unpacked: PKR 13,513/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/sc437-1798286812908.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:06:55.603Z"
+  },
+  {
    "id": "p1798286730777",
    "sku": "SC-499",
    "title": "Compact Bullet Ice Maker 1L (12kg/24h)",
