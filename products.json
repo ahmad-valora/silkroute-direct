@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798268678061",
+   "sku": "A5-2",
+   "title": "Car Jump Starter + Air Pump (Smart Clamps)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "Jump starter + 150 PSI pump, smart clamps, 4×2000mAh, Type-C. PKR 6,260 unpacked. MOQ: 24 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a52-1798268674819.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:04:38.061Z"
+  },
+  {
    "id": "p1798268586126",
    "sku": "A5-1",
    "title": "Compact Digital Cordless Air Pump",
