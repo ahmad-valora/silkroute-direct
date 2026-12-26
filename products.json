@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798271276597",
+   "sku": "JU-5000",
+   "title": "300ml Dual-Battery USB Juice Cup",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 60,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "300ml USB juice cup, 30W, 2×1500mAh battery, 3.7V, CE. PKR 994 unpacked. MOQ: 60 pcs (1 CTN). Direct company shipping.",
+   "image": "images/ju5000-1798271273359.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:47:56.597Z"
+  },
+  {
    "id": "p1798271176343",
    "sku": "DDZ-08",
    "title": "380ml Portable USB Juice Cup (5 Colors)",
