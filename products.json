@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302104960",
+   "sku": "SC-518A",
+   "title": "5L Stand Mixer (304 Stainless Bowl)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W stand mixer (actual 600W), 5L 304 bowl, 10-speed, 3 tools. Unpacked: PKR 12,917/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc518a-1798302100940.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:21:44.960Z"
+  },
+  {
    "id": "p1798301995672",
    "sku": "SC-8801",
    "title": "Touch-Screen 8L Dough Kneading Machine",
