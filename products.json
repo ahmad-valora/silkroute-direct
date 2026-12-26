@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798288760783",
+   "sku": "SC-399",
+   "title": "12L Top-Lid Flip-Open Air Fryer (Black/Gold)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W flip-lid air fryer (actual 1400W), 12L, touch, AC220–240V, CE. Unpacked: PKR 8,744/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/sc399-1798288757794.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:39:20.783Z"
+  },
+  {
    "id": "p1798288662651",
    "sku": "CY-5001-E",
    "title": "Cream-White Visible-Window Square Air Fryer",
