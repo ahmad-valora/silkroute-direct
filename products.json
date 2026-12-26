@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798273304023",
+   "sku": "HD60-100Y01",
+   "title": "6L Stainless Digital Pressure Cooker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "6L actual (8L class) steel pressure cooker, actual 1000W, 220–240V. PKR 8,347 unpacked. MOQ: 4 pcs (1 CTN). Direct company shipping.",
+   "image": "images/hd60100y01-1798273300485.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:21:44.023Z"
+  },
+  {
    "id": "p1798273212479",
    "sku": "SC-395",
    "title": "6L Matte Black Electric Pressure Cooker",
