@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302661231",
+   "sku": "SC-206A",
+   "title": "Square Electric Frying Pan 30cm",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "600W square frying pan, 30cm, AC220–240V 50/60Hz. Unpacked: PKR 1,341/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/sc206a-1798302657040.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:31:01.231Z"
+  },
+  {
    "id": "p1798302545739",
    "sku": "SC-208",
    "title": "Mini Electric Pot with Steel Steamer 18cm",
