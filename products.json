@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798282541097",
+   "sku": "SC-5501",
+   "title": "Flat 180° Panini Press & Grill 1000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 8,
+   "unit": "pcs",
+   "bufferNote": "",
+   "spec": "1000W panini grill, 180° flat-open plates, AC220–240V 50/60Hz. Unpacked: PKR 2,782/pc. MOQ: 8 pcs/ctn. Direct company shipping.",
+   "image": "images/sc5501-1798282538202.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T10:55:41.097Z"
+  },
+  {
    "id": "p1798282474587",
    "sku": "SC-017",
    "title": "Electric Crepe & Pancake Maker 800W",
