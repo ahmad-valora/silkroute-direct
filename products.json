@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798303856923",
+   "sku": "SC-5505",
+   "title": "12-Stitch Multifunctional Mini Sewing Machine",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "7.2W 12-stitch sewing machine (actual 7.2W), AC110–220V / 4×AA. Unpacked: PKR 3,478/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/sc5505-1798303851487.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:50:56.923Z"
+  },
+  {
    "id": "p1798303730007",
    "sku": "SC-5504",
    "title": "Compact Mini Sewing Machine 6W",
