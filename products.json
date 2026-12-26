@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286547722",
+   "sku": "SC-50L",
+   "title": "50L 2-in-1 Electric Oven with Dual Hot Plates",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 1,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1700W+1600W 2-in-1 oven w/ dual hot plates, 50L, AC220–240V, CE. Unpacked: PKR 10,334/pc. MOQ: 1 pc/ctn. Direct company shipping.",
+   "image": "images/sc50l-1798286544671.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:02:27.722Z"
+  },
+  {
    "id": "p1798286434541",
    "sku": "SC-38L",
    "title": "Family Electric Oven 38L",
