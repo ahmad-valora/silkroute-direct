@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798285899608",
+   "sku": "SC-355",
+   "title": "Glass Turkish Coffee Maker 0.5L",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "800W glass coffee pot (actual 500W), 0.5L, AC220–240V, CE. Unpacked: PKR 1,043/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/sc355-1798285896358.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T11:51:39.609Z"
+  },
+  {
    "id": "p1798285800817",
    "sku": "SC-554",
    "title": "Drip Coffee Maker 1.2L Glass Carafe",
