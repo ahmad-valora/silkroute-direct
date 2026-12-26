@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798297252562",
+   "sku": "SC-2027G",
+   "title": "8-in-1 Heavy Blender & Food Processor Set",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "9500W 8-in-1 processor (actual 600W), 4L+2L+0.8L, 15-speed. Unpacked: PKR 5,465/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/sc2027g-1798297244848.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T15:00:52.562Z"
+  },
+  {
    "id": "p1798297137759",
    "sku": "SC-415C",
    "title": "3-in-1 Heavy-Duty Timer Blender 2.5L",
