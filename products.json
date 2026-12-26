@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798289096274",
+   "sku": "RB-912",
+   "title": "5-Tray Digital Touch Food Dehydrator 1000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1000W touch 5-tray dehydrator (actual 1000W), 35–70°C, CE. Unpacked: PKR 4,273/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/rb912-1798289092580.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:44:56.274Z"
+  },
+  {
    "id": "p1798288967061",
    "sku": "RB-901",
    "title": "5-Tray Knob Food Dehydrator 600W",
