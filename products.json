@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272028552",
+   "sku": "SC-317",
+   "title": "2.3L Large Glass Electric Kettle",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.3L glass kettle, inner steel lid, 1500W, AC220–240V 50/60Hz. PKR 1,242 unpacked. MOQ: 12 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc317-1798272025313.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:00:28.553Z"
+  },
+  {
    "id": "p1798271943103",
    "sku": "SC-301",
    "title": "2.0L Blue-LED Glass Electric Kettle",
