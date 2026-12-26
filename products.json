@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798302863211",
+   "sku": "SC-6603",
+   "title": "Single-Burner Induction Hot Plate 2000W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 10,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "2000W induction cooker (actual 2000W), AC220–240V, CE. Unpacked: PKR 2,285/pc. MOQ: 10 pcs/ctn. Direct company shipping.  Buffer note:",
+   "image": "images/sc6603-1798302859193.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:34:23.211Z"
+  },
+  {
    "id": "p1798302753305",
    "sku": "SC-374",
    "title": "Electric Pizza & Flat Pancake Pan 34cm",
