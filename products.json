@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798303063799",
+   "sku": "SC-7041",
+   "title": "Heavy Flat Commercial-Style Induction Plate",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "5000W heavy induction plate (actual 2500W), dual knob, AC220–240V. Unpacked: PKR 7,949/pc. MOQ: 6 pcs/ctn. Direct company shipping.",
+   "image": "images/sc7041-1798303058304.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:37:43.799Z"
+  },
+  {
    "id": "p1798302962649",
    "sku": "SC-7039",
    "title": "Wood-Grain Infrared Radiant Hot Plate 3500W",
