@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301257111",
+   "sku": "SC-466",
+   "title": "Heavy-Duty Pure-Copper Hand Blender 1200W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "1200W hand blender (actual 1200W), 4-blade, copper motor, CE. Unpacked: PKR 2,583/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/sc466-1798301253425.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:07:37.111Z"
+  },
+  {
    "id": "p1798301115812",
    "sku": "KK-668",
    "title": "Stainless-Shaft Hand Blender 400W",
