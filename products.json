@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798303730007",
+   "sku": "SC-5504",
+   "title": "Compact Mini Sewing Machine 6W",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 20,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "6W mini sewing machine (actual 6W), AC110–220V / DC. Unpacked: PKR 1,292/pc. MOQ: 20 pcs/ctn. Direct company shipping.",
+   "image": "images/sc5504-1798303723585.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:48:50.007Z"
+  },
+  {
    "id": "p1798303515288",
    "sku": "SC-382",
    "title": "Dual-Display Baby Bottle Warmer 1.3L",
