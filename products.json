@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798268498243",
+   "sku": "A5",
+   "title": "Digital Cordless Car Air Pump (Bar Display)",
+   "category": "Auto Tech",
+   "shipping": "Sea (45–55d)",
+   "moq": 32,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "150 PSI cordless pump + power bank, 2×2000mAh, Type-C, 19L/min. PKR 2,633 unpacked. MOQ: 30 pcs (1 CTN). Direct company shipping.",
+   "image": "images/a5-1798268493628.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:01:38.243Z"
+  },
+  {
    "id": "p1798268404996",
    "sku": "A3-2",
    "title": "Dual-Display Cordless Tire Inflator (Pro Panel)",
