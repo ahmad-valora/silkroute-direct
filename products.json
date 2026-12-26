@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798301734861",
+   "sku": "RDL612",
+   "title": "5-Speed Red/Black Stainless Hand Mixer",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 24,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "500W steel-trim hand mixer, 5-speed, AC220–240V 50/60Hz. Unpacked: PKR 1,441/pc. MOQ: 24 pcs/ctn. Direct company shipping.",
+   "image": "images/rdl612-1798301725825.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T16:15:34.861Z"
+  },
+  {
    "id": "p1798301621558",
    "sku": "MM-135",
    "title": "7-Speed Compact Hand Mixer 300W",
