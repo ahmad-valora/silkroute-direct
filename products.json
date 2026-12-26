@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798287661965",
+   "sku": "KW-288-8",
+   "title": "12L Glass Convection Air Fryer Oven",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 4,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "3500W glass air fryer oven (actual 800W), 12L, knob, AC220–240V. Unpacked: PKR 4,273/pc. MOQ: 4 pcs/ctn. Direct company shipping.",
+   "image": "images/kw2888-1798287658438.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:21:01.965Z"
+  },
+  {
    "id": "p1798287110215",
    "sku": "SC-458",
    "title": "Large Touch Slush & Frozen Drink Machine 2L",
