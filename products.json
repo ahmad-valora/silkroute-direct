@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798269940318",
+   "sku": "SC-8602G",
+   "title": "2.0L Glass Bowl Meat Grinder (3-Speed)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 12,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "2.0L glass bowl grinder, 3 speeds, actual 300W, 4 blades, 220–240V, CE. PKR 1,590 unpacked. MOQ: 12 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc8602g-1798269937279.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T07:25:40.318Z"
+  },
+  {
    "id": "p1798269835635",
    "sku": "SC-8803",
    "title": "2.5L Ribbed Glass Meat Grinder",
