@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798273517958",
+   "sku": "SC-489-15L",
+   "title": "15L XL Commercial Electric Pressure Cooker",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 1,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "15L commercial pressure cooker, actual 1900W, AC220–240V, CE. PKR 25,835 unpacked. MOQ: 1 pc (1 CTN). Direct company shipping.",
+   "image": "images/sc48915l-1798273514478.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:25:17.959Z"
+  },
+  {
    "id": "p1798273392481",
    "sku": "SC-488-12L",
    "title": "12L Large Family Electric Pressure Cooker",
