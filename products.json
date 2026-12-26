@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798272665881",
+   "sku": "SC-490",
+   "title": "1.2L + 1.8L Dual Glass Tea Kettle Set",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 6,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory rate. Sea freight, duty, and local delivery quoted separately on order confirmation.",
+   "spec": "1.2L+1.8L dual glass tea set, actual 1800W, 220–240V, CE. PKR 3,875 unpacked. MOQ: 6 pcs (1 CTN). Direct company shipping.",
+   "image": "images/sc490-1798272662983.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T08:11:05.881Z"
+  },
+  {
    "id": "p1798272570664",
    "sku": "SC-352",
    "title": "3-in-1 Kettle & 2-Cup Tea Tray Set",
