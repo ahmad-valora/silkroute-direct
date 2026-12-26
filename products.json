@@ -4,6 +4,20 @@
  },
  "products": [
   {
+   "id": "p1798286730777",
+   "sku": "SC-499",
+   "title": "Compact Bullet Ice Maker 1L (12kg/24h)",
+   "category": "Kitchen Appliances",
+   "shipping": "Sea (45–55d)",
+   "moq": 2,
+   "unit": "pcs",
+   "bufferNote": "Unpacked ex-factory wholesale rate; sea freight, duty & local delivery calculated per carton order.",
+   "spec": "100W bullet ice maker (actual 100W), 1L, 12kg/24h, 6–8 min, AC220–240V. Unpacked: PKR 12,520/pc. MOQ: 2 pcs/ctn. Direct company shipping.",
+   "image": "images/sc499-1798286727348.jpg",
+   "videoUrl": "",
+   "added": "2026-12-26T12:05:30.777Z"
+  },
+  {
    "id": "p1798286633372",
    "sku": "SC-441",
    "title": "Large Electric Oven 60L",
