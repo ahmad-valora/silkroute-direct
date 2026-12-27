@@ -1180,21 +1180,27 @@ verifyCountryCurrency();
           <h2 id="pc-title" class="text-sm font-extrabold text-[#F5F2EB] mt-0.5 leading-snug truncate">Check Your Wholesale Profit</h2>
           <p id="pc-sku" class="text-[10px] text-zinc-400 truncate">Enter your buying &amp; selling price in PKR</p>
         </div>
-        <button type="button" onclick="closeProfitCalc()" class="w-7 h-7 shrink-0 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 flex items-center justify-center text-xs">✕</button>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <div class="inline-flex rounded-lg border border-amber-400/35 bg-[#0B0C0F] p-0.5 text-[10px] font-bold">
+            <button id="pc-cur-pkr" type="button" onclick="setCalcCurrency('PKR')" class="px-2 py-1 rounded-md transition">PKR</button>
+            <button id="pc-cur-usd" type="button" onclick="setCalcCurrency('USD')" class="px-2 py-1 rounded-md transition">USD</button>
+          </div>
+          <button type="button" onclick="closeProfitCalc()" class="w-7 h-7 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 flex items-center justify-center text-xs">✕</button>
+        </div>
       </div>
 
       <div class="grid grid-cols-2 gap-2">
         <label class="block space-y-0.5">
-          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Factory Cost (PKR)</span>
-          <input id="pc-cost" type="number" min="0" step="1" placeholder="e.g. 2223" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
+          <span id="pc-lbl-cost" class="text-[10px] font-semibold text-zinc-400 uppercase">Factory Cost (PKR)</span>
+          <input id="pc-cost" type="number" min="0" step="any" placeholder="e.g. 2223" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
         </label>
         <label class="block space-y-0.5">
-          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Selling Price (PKR)</span>
-          <input id="pc-sell" type="number" min="0" step="1" placeholder="e.g. 5500" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
+          <span id="pc-lbl-sell" class="text-[10px] font-semibold text-zinc-400 uppercase">Selling Price (PKR)</span>
+          <input id="pc-sell" type="number" min="0" step="any" placeholder="e.g. 5500" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
         </label>
         <label class="block space-y-0.5">
-          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Shipping / Extra</span>
-          <input id="pc-ship" type="number" min="0" step="1" value="0" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
+          <span id="pc-lbl-ship" class="text-[10px] font-semibold text-zinc-400 uppercase">Shipping / Extra (PKR)</span>
+          <input id="pc-ship" type="number" min="0" step="any" value="0" oninput="updateProfitCalc()" class="lux-input w-full px-2.5 py-1.5 text-xs rounded-lg font-bold" />
         </label>
         <label class="block space-y-0.5">
           <span class="text-[10px] font-semibold text-zinc-400 uppercase">Order Qty / MOQ</span>
@@ -1239,11 +1245,59 @@ verifyCountryCurrency();
 
   <script>
     let activeCalcProduct = null;
-    function fmtPkr(n) {
-      return 'PKR ' + Math.round(n || 0).toLocaleString('en-US');
+    let calcCurrency = 'PKR';
+    function getCalcRate() {
+      return (state && Number.isFinite(state.usdPkrRate) && state.usdPkrRate > 50)
+        ? state.usdPkrRate
+        : (typeof SRD_FALLBACK_USD_PKR !== 'undefined' ? SRD_FALLBACK_USD_PKR : 276.45);
+    }
+    function fmtCalcMoney(n) {
+      const val = Number(n) || 0;
+      if (calcCurrency === 'USD') {
+        const sign = val < 0 ? '-' : '';
+        return sign + '$' + Math.abs(val).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+      return 'PKR ' + Math.round(val).toLocaleString('en-US');
+    }
+    function syncCalcCurrencyUI() {
+      const isUsd = calcCurrency === 'USD';
+      const pkrBtn = document.getElementById('pc-cur-pkr');
+      const usdBtn = document.getElementById('pc-cur-usd');
+      if (pkrBtn && usdBtn) {
+        pkrBtn.className = 'px-2 py-1 rounded-md transition ' + (!isUsd ? 'gold-gradient text-[#0B0C0F]' : 'text-zinc-400 hover:text-white');
+        usdBtn.className = 'px-2 py-1 rounded-md transition ' + (isUsd ? 'gold-gradient text-[#0B0C0F]' : 'text-zinc-400 hover:text-white');
+      }
+      document.getElementById('pc-lbl-cost').textContent = 'Factory Cost (' + calcCurrency + ')';
+      document.getElementById('pc-lbl-sell').textContent = 'Selling Price (' + calcCurrency + ')';
+      document.getElementById('pc-lbl-ship').textContent = 'Shipping / Extra (' + calcCurrency + ')';
+      document.getElementById('pc-cost').placeholder = isUsd ? 'e.g. 8.04' : 'e.g. 2223';
+      document.getElementById('pc-sell').placeholder = isUsd ? 'e.g. 19.99' : 'e.g. 5500';
+      if (!activeCalcProduct) {
+        document.getElementById('pc-sku').textContent = isUsd
+          ? 'Global mode (1 USD ≈ ' + getCalcRate().toFixed(2) + ' PKR)'
+          : 'Compare any factory cost vs your Daraz / shop price';
+      }
+    }
+    function setCalcCurrency(nextCur) {
+      if (nextCur === calcCurrency) return;
+      const rate = getCalcRate();
+      ['pc-cost', 'pc-sell', 'pc-ship'].forEach(id => {
+        const el = document.getElementById(id);
+        const v = Number(el.value);
+        if (el.value !== '' && Number.isFinite(v) && v >= 0) {
+          el.value = nextCur === 'USD'
+            ? (v / rate).toFixed(2)
+            : Math.round(v * rate);
+        }
+      });
+      calcCurrency = nextCur;
+      syncCalcCurrencyUI();
+      updateProfitCalc();
     }
     function openProfitCalc(productId) {
       activeCalcProduct = productId ? PUBLIC_PRODUCTS.find(x => String(x.id) === String(productId)) : null;
+      calcCurrency = (state && state.currency === 'USD') ? 'USD' : 'PKR';
+      const rate = getCalcRate();
       const modal = document.getElementById('profit-calc-modal');
       const titleEl = document.getElementById('pc-title');
       const skuEl = document.getElementById('pc-sku');
@@ -1256,21 +1310,26 @@ verifyCountryCurrency();
       if (activeCalcProduct) {
         titleEl.textContent = activeCalcProduct.title;
         skuEl.textContent = 'SKU: ' + activeCalcProduct.sku + ' · MOQ: ' + activeCalcProduct.moq + ' ' + (activeCalcProduct.unit || 'pcs');
-        const c = Number(activeCalcProduct.pricePkr) || 0;
-        costEl.value = c > 0 ? Math.round(c) : '';
-        sellEl.value = c > 0 ? Math.round(c * 2.2) : '';
+        const cPkr = Number(activeCalcProduct.pricePkr) || 0;
+        if (cPkr > 0) {
+          costEl.value = calcCurrency === 'USD' ? (cPkr / rate).toFixed(2) : Math.round(cPkr);
+          sellEl.value = calcCurrency === 'USD' ? ((cPkr * 2.2) / rate).toFixed(2) : Math.round(cPkr * 2.2);
+        } else {
+          costEl.value = '';
+          sellEl.value = '';
+        }
         qtyEl.value = Number(activeCalcProduct.moq) || 10;
         shipEl.value = 0;
         orderBtn.classList.remove('hidden');
       } else {
         titleEl.textContent = 'Check Your Wholesale Profit';
-        skuEl.textContent = 'Compare any factory cost vs your Daraz / shop price';
         costEl.value = '';
         sellEl.value = '';
         qtyEl.value = 20;
         shipEl.value = 0;
         orderBtn.classList.add('hidden');
       }
+      syncCalcCurrencyUI();
       updateProfitCalc();
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -1300,15 +1359,15 @@ verifyCountryCurrency();
       const investEl = document.getElementById('pc-invest');
       const totalEl = document.getElementById('pc-profit-total');
 
-      unitEl.textContent = fmtPkr(s.profitUnit);
+      unitEl.textContent = fmtCalcMoney(s.profitUnit);
       unitEl.className = 'font-extrabold ' + (s.profitUnit >= 0 ? 'text-emerald-400' : 'text-rose-400');
       marginEl.textContent = s.roi + '% ROI';
       marginEl.className = 'px-2 py-0.5 rounded-full text-[10px] font-bold border ' +
         (s.profitUnit >= 0
           ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
           : 'bg-rose-500/15 text-rose-300 border-rose-500/30');
-      investEl.textContent = fmtPkr(s.invest);
-      totalEl.textContent = fmtPkr(s.profitTotal);
+      investEl.textContent = fmtCalcMoney(s.invest);
+      totalEl.textContent = fmtCalcMoney(s.profitTotal);
     }
     function buildProfitSummaryText() {
       const s = getCalcStats();
@@ -1317,11 +1376,12 @@ verifyCountryCurrency();
         : 'SilkRoute Direct — Wholesale Profit Check';
       return [
         head,
-        `Factory Cost: ${fmtPkr(s.cost)}/pc` + (s.ship > 0 ? ` (+ ${fmtPkr(s.ship)} shipping)` : ''),
-        `Selling Price: ${fmtPkr(s.sell)}/pc`,
-        `Profit per pc: ${fmtPkr(s.profitUnit)} (${s.roi}% ROI)`,
-        `Qty: ${s.qty} pcs | Investment: ${fmtPkr(s.invest)}`,
-        `Est. Total Profit: ${fmtPkr(s.profitTotal)}`,
+        `Currency: ${calcCurrency}`,
+        `Factory Cost: ${fmtCalcMoney(s.cost)}/pc` + (s.ship > 0 ? ` (+ ${fmtCalcMoney(s.ship)} shipping)` : ''),
+        `Selling Price: ${fmtCalcMoney(s.sell)}/pc`,
+        `Profit per pc: ${fmtCalcMoney(s.profitUnit)} (${s.roi}% ROI)`,
+        `Qty: ${s.qty} pcs | Investment: ${fmtCalcMoney(s.invest)}`,
+        `Est. Total Profit: ${fmtCalcMoney(s.profitTotal)}`,
         '',
         'Check more factory rates: https://ahmad-valora.github.io/silkroute-direct/'
       ].join('\n');
