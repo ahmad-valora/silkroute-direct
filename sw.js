@@ -1,4 +1,4 @@
-const V = 'silkroute-v4', META = 'srd-meta';
+const V = 'silkroute-v5', META = 'srd-meta';
 const CORE = ['./', './index.html', './products.json', './manifest.json', './icon.jpg'];
 
 self.addEventListener('install', e => {
@@ -10,11 +10,14 @@ self.addEventListener('activate', e => {
   self.clients.claim();
 });
 
-// Network first, so new products always show; cache is only the offline fallback.
+// Network first with no-store for HTML & products.json so updates appear immediately.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || e.request.url.includes('api.github.com')) return;
+  const u = e.request.url;
+  const isFresh = e.request.mode === 'navigate' || u.endsWith('/') || u.includes('index.html') || u.includes('products.json');
+  const req = isFresh ? new Request(e.request, { cache: 'no-store' }) : e.request;
   e.respondWith(
-    fetch(e.request).then(r => {
+    fetch(req).then(r => {
       if (r && (r.status === 200 || r.type === 'opaque')) { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); }
       return r;
     }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(m => m || caches.match('./index.html')))
