@@ -1,26 +1,61 @@
-const V = 'silkroute-v5', META = 'srd-meta';
+const V = 'silkroute-v6', META = 'srd-meta';
 const CORE = ['./', './index.html', './products.json', './manifest.json', './icon.jpg'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {}));
 });
+
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V && x !== META).map(x => caches.delete(x)))));
   self.clients.claim();
 });
 
-// Network first with no-store for HTML & products.json so updates appear immediately.
+// Stale-While-Revalidate: open INSTANTLY from cache even on slow net, update silently in background!
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || e.request.url.includes('api.github.com')) return;
   const u = e.request.url;
-  const isFresh = e.request.mode === 'navigate' || u.endsWith('/') || u.includes('index.html') || u.includes('products.json');
-  const req = isFresh ? new Request(e.request, { cache: 'no-store' }) : e.request;
+  const isImage = /\.(?:jpg|jpeg|png|webp|gif|svg)(?:\?|$)/i.test(u);
+  const isLiveData = e.request.mode === 'navigate' || u.endsWith('/') || u.includes('index.html') || u.includes('products.json');
+
+  // Images: Cache-first for instant smooth scrolling
+  if (isImage) {
+    e.respondWith(
+      caches.open(V).then(async cache => {
+        const cached = await cache.match(e.request, { ignoreSearch: true });
+        if (cached) return cached;
+        const fresh = await fetch(e.request);
+        if (fresh && (fresh.status === 200 || fresh.type === 'opaque')) cache.put(e.request, fresh.clone());
+        return fresh;
+      }).catch(() => caches.match(e.request, { ignoreSearch: true }))
+    );
+    return;
+  }
+
+  // HTML & products.json: Show cached version instantly, refresh cache in background
+  if (isLiveData) {
+    e.respondWith(
+      caches.open(V).then(async cache => {
+        const cached = await cache.match(e.request, { ignoreSearch: true });
+        const netPromise = fetch(new Request(e.request, { cache: 'no-cache' })).then(r => {
+          if (r && r.status === 200) cache.put(e.request, r.clone());
+          return r;
+        }).catch(() => null);
+        return cached || (await netPromise) || caches.match('./index.html');
+      })
+    );
+    return;
+  }
+
+  // Everything else: network with cache fallback
   e.respondWith(
-    fetch(req).then(r => {
-      if (r && (r.status === 200 || r.type === 'opaque')) { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); }
+    fetch(e.request).then(r => {
+      if (r && (r.status === 200 || r.type === 'opaque')) {
+        const c = r.clone();
+        caches.open(V).then(x => x.put(e.request, c));
+      }
       return r;
-    }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(m => m || caches.match('./index.html')))
+    }).catch(() => caches.match(e.request, { ignoreSearch: true }))
   );
 });
 
