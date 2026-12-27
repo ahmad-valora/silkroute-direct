@@ -162,17 +162,20 @@
       <div class="lux-card-gold rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
         <div class="space-y-1.5">
           <div class="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-widest text-amber-300">
-            <i data-lucide="crown" class="w-3.5 h-3.5"></i> <span data-i18n="heroBadge">Sourcing agent · Verified China factories · Bulk only</span>
+            <i data-lucide="crown" class="w-3.5 h-3.5"></i> <span data-i18n="heroBadge">China Factory Rate Checker · Verified · Bulk only</span>
           </div>
           <h1 data-i18n="heroTitle" class="font-serif-lux text-xl sm:text-2xl font-bold text-[#F5F2EB] tracking-tight leading-tight">
-            We connect you to verified China factories
+            Check real factory rates before you buy
           </h1>
           <p data-i18n="heroSub" class="text-xs sm:text-sm text-zinc-300 max-w-2xl leading-relaxed">
             You pay the factory’s company bank account directly. SilkRoute Direct never receives or holds your money. The factory ships to your address.
           </p>
-          <div class="pt-1.5">
+          <div class="pt-1.5 flex flex-wrap items-center gap-2">
             <button id="hero-install-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl gold-gradient text-[#0B0C0F] text-xs font-extrabold hover:opacity-95 transition shadow-md">
               <i data-lucide="download" class="w-3.5 h-3.5"></i> Install App
+            </button>
+            <button id="hero-calc-btn" type="button" onclick="openProfitCalc(null)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0B0C0F]/90 border border-amber-400/40 text-amber-300 text-xs font-bold hover:border-amber-300 hover:bg-amber-400/10 transition shadow-md">
+              <i data-lucide="calculator" class="w-3.5 h-3.5"></i> Profit Calculator
             </button>
           </div>
         </div>
@@ -873,8 +876,11 @@
                 </div>
                 ${p.videoUrl ? `<a href="${esc(p.videoUrl)}" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-amber-400/15 border border-amber-400/35 text-amber-200 text-[10px] font-bold flex items-center gap-1 hover:bg-amber-400/25"><i data-lucide="play" class="w-3 h-3"></i>Video</a>` : ''}
               </div>
-              <div class="mt-auto pt-1">
-                <button data-rfq="${esc(p.id)}" class="w-full py-2.5 rounded-xl gold-gradient text-[#0B0C0F] text-xs font-extrabold hover:opacity-95 transition">
+              <div class="mt-auto pt-1 flex items-center gap-1.5">
+                <button data-calc="${esc(p.id)}" type="button" title="Calculate profit margin" class="shrink-0 px-3 py-2.5 rounded-xl bg-white/5 border border-amber-400/35 text-amber-300 text-xs font-bold hover:bg-amber-400/15 transition flex items-center gap-1">
+                  <i data-lucide="calculator" class="w-3.5 h-3.5"></i><span>Profit</span>
+                </button>
+                <button data-rfq="${esc(p.id)}" class="flex-1 py-2.5 rounded-xl gold-gradient text-[#0B0C0F] text-xs font-extrabold hover:opacity-95 transition">
                   ${esc(t('bulkBtn'))}
                 </button>
               </div>
@@ -884,6 +890,7 @@
       }).join('');
 
       grid.querySelectorAll('[data-rfq]').forEach(b => b.addEventListener('click', () => openRfqModal(b.dataset.rfq)));
+      grid.querySelectorAll('[data-calc]').forEach(b => b.addEventListener('click', () => openProfitCalc(b.dataset.calc)));
     }
 
     function renderOrders() {
@@ -1154,5 +1161,185 @@ loadCatalog();
 refreshUsdPkrRate();
 verifyCountryCurrency();
   </script>
+
+  <!-- PROFIT MARGIN CALCULATOR MODAL -->
+  <div id="profit-calc-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm no-print">
+    <div class="w-full max-w-md lux-card-gold rounded-2xl p-5 shadow-2xl space-y-4 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <p class="text-[10px] font-bold uppercase tracking-widest text-amber-300 flex items-center gap-1.5">
+            <i data-lucide="calculator" class="w-3.5 h-3.5"></i> Profit Margin Calculator
+          </p>
+          <h2 id="pc-title" class="text-base font-extrabold text-[#F5F2EB] mt-0.5 leading-snug">Check Your Wholesale Profit</h2>
+          <p id="pc-sku" class="text-[11px] text-zinc-400">Enter your buying &amp; selling price in PKR</p>
+        </div>
+        <button type="button" onclick="closeProfitCalc()" class="w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 flex items-center justify-center text-sm">✕</button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <label class="block space-y-1">
+          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Factory Cost (PKR/pc)</span>
+          <input id="pc-cost" type="number" min="0" step="1" placeholder="e.g. 2223" oninput="updateProfitCalc()" class="lux-input w-full px-3 py-2 text-xs rounded-xl font-bold" />
+        </label>
+        <label class="block space-y-1">
+          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Your Selling Price (PKR)</span>
+          <input id="pc-sell" type="number" min="0" step="1" placeholder="e.g. 5500" oninput="updateProfitCalc()" class="lux-input w-full px-3 py-2 text-xs rounded-xl font-bold" />
+        </label>
+        <label class="block space-y-1">
+          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Shipping / Extra (PKR/pc)</span>
+          <input id="pc-ship" type="number" min="0" step="1" value="0" oninput="updateProfitCalc()" class="lux-input w-full px-3 py-2 text-xs rounded-xl font-bold" />
+        </label>
+        <label class="block space-y-1">
+          <span class="text-[10px] font-semibold text-zinc-400 uppercase">Order Qty (pcs / MOQ)</span>
+          <input id="pc-qty" type="number" min="1" step="1" value="10" oninput="updateProfitCalc()" class="lux-input w-full px-3 py-2 text-xs rounded-xl font-bold" />
+        </label>
+      </div>
+
+      <div class="bg-[#0B0C0F]/95 border border-amber-400/25 rounded-xl p-3.5 space-y-2">
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-zinc-400">Profit per piece</span>
+          <span id="pc-profit-unit" class="font-extrabold text-emerald-400">PKR 0</span>
+        </div>
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-zinc-400">ROI / Margin</span>
+          <span id="pc-margin" class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px] font-bold">0%</span>
+        </div>
+        <div class="border-t border-white/10 pt-2 flex items-center justify-between text-xs">
+          <span class="text-zinc-400">Total Investment</span>
+          <span id="pc-invest" class="font-bold text-[#F5F2EB]">PKR 0</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold text-amber-200">Total Carton Profit</span>
+          <span id="pc-profit-total" class="text-lg font-extrabold gold-text">PKR 0</span>
+        </div>
+      </div>
+
+      <p class="text-[10px] text-zinc-500 leading-relaxed">Estimate only. Shipping, customs &amp; Daraz/marketplace fees depend on order batch and city. Confirm final landed rate on WhatsApp.</p>
+
+      <div class="grid grid-cols-2 gap-2">
+        <button type="button" onclick="shareProfitCalc()" class="py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-1.5 transition">
+          <i data-lucide="share-2" class="w-3.5 h-3.5"></i> Share Deal
+        </button>
+        <button type="button" onclick="copyProfitCalc()" class="py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-[#F5F2EB] text-xs font-bold flex items-center justify-center gap-1.5 transition">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Result
+        </button>
+      </div>
+      <button id="pc-order-btn" type="button" onclick="orderFromProfitCalc()" class="hidden w-full py-2.5 rounded-xl gold-gradient text-[#0B0C0F] text-xs font-extrabold hover:opacity-95 transition">
+        Get Bulk Quote for This Product
+      </button>
+    </div>
+  </div>
+
+  <script>
+    let activeCalcProduct = null;
+    function fmtPkr(n) {
+      return 'PKR ' + Math.round(n || 0).toLocaleString('en-US');
+    }
+    function openProfitCalc(productId) {
+      activeCalcProduct = productId ? PUBLIC_PRODUCTS.find(x => String(x.id) === String(productId)) : null;
+      const modal = document.getElementById('profit-calc-modal');
+      const titleEl = document.getElementById('pc-title');
+      const skuEl = document.getElementById('pc-sku');
+      const costEl = document.getElementById('pc-cost');
+      const sellEl = document.getElementById('pc-sell');
+      const shipEl = document.getElementById('pc-ship');
+      const qtyEl = document.getElementById('pc-qty');
+      const orderBtn = document.getElementById('pc-order-btn');
+
+      if (activeCalcProduct) {
+        titleEl.textContent = activeCalcProduct.title;
+        skuEl.textContent = 'SKU: ' + activeCalcProduct.sku + ' · MOQ: ' + activeCalcProduct.moq + ' ' + (activeCalcProduct.unit || 'pcs');
+        const c = Number(activeCalcProduct.pricePkr) || 0;
+        costEl.value = c > 0 ? Math.round(c) : '';
+        sellEl.value = c > 0 ? Math.round(c * 2.2) : '';
+        qtyEl.value = Number(activeCalcProduct.moq) || 10;
+        shipEl.value = 0;
+        orderBtn.classList.remove('hidden');
+      } else {
+        titleEl.textContent = 'Check Your Wholesale Profit';
+        skuEl.textContent = 'Compare any factory cost vs your Daraz / shop price';
+        costEl.value = '';
+        sellEl.value = '';
+        qtyEl.value = 20;
+        shipEl.value = 0;
+        orderBtn.classList.add('hidden');
+      }
+      updateProfitCalc();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (window.lucide) lucide.createIcons();
+    }
+    function closeProfitCalc() {
+      const modal = document.getElementById('profit-calc-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    function getCalcStats() {
+      const cost = Math.max(0, Number(document.getElementById('pc-cost').value) || 0);
+      const sell = Math.max(0, Number(document.getElementById('pc-sell').value) || 0);
+      const ship = Math.max(0, Number(document.getElementById('pc-ship').value) || 0);
+      const qty = Math.max(1, Math.round(Number(document.getElementById('pc-qty').value) || 1));
+      const landed = cost + ship;
+      const profitUnit = sell - landed;
+      const invest = landed * qty;
+      const profitTotal = profitUnit * qty;
+      const roi = landed > 0 ? Math.round((profitUnit / landed) * 100) : 0;
+      return { cost, sell, ship, qty, landed, profitUnit, invest, profitTotal, roi };
+    }
+    function updateProfitCalc() {
+      const s = getCalcStats();
+      const unitEl = document.getElementById('pc-profit-unit');
+      const marginEl = document.getElementById('pc-margin');
+      const investEl = document.getElementById('pc-invest');
+      const totalEl = document.getElementById('pc-profit-total');
+
+      unitEl.textContent = fmtPkr(s.profitUnit);
+      unitEl.className = 'font-extrabold ' + (s.profitUnit >= 0 ? 'text-emerald-400' : 'text-rose-400');
+      marginEl.textContent = s.roi + '% ROI';
+      marginEl.className = 'px-2 py-0.5 rounded-full text-[10px] font-bold border ' +
+        (s.profitUnit >= 0
+          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+          : 'bg-rose-500/15 text-rose-300 border-rose-500/30');
+      investEl.textContent = fmtPkr(s.invest);
+      totalEl.textContent = fmtPkr(s.profitTotal);
+    }
+    function buildProfitSummaryText() {
+      const s = getCalcStats();
+      const head = activeCalcProduct
+        ? `SilkRoute Direct — Profit Check\n${activeCalcProduct.title} (${activeCalcProduct.sku})`
+        : 'SilkRoute Direct — Wholesale Profit Check';
+      return [
+        head,
+        `Factory Cost: ${fmtPkr(s.cost)}/pc` + (s.ship > 0 ? ` (+ ${fmtPkr(s.ship)} shipping)` : ''),
+        `Selling Price: ${fmtPkr(s.sell)}/pc`,
+        `Profit per pc: ${fmtPkr(s.profitUnit)} (${s.roi}% ROI)`,
+        `Qty: ${s.qty} pcs | Investment: ${fmtPkr(s.invest)}`,
+        `Est. Total Profit: ${fmtPkr(s.profitTotal)}`,
+        '',
+        'Check more factory rates: https://ahmad-valora.github.io/silkroute-direct/'
+      ].join('\n');
+    }
+    function shareProfitCalc() {
+      const txt = buildProfitSummaryText();
+      window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener,noreferrer');
+    }
+    function copyProfitCalc() {
+      const txt = buildProfitSummaryText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(() => showToast('Profit summary copied!'));
+      } else {
+        showToast('Use Share Deal to copy text');
+      }
+    }
+    function orderFromProfitCalc() {
+      const id = activeCalcProduct ? activeCalcProduct.id : null;
+      closeProfitCalc();
+      if (id) openRfqModal(id);
+    }
+    document.getElementById('profit-calc-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'profit-calc-modal') closeProfitCalc();
+    });
+  </script>
+
 </body>
 </html>
