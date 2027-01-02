@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta name="google-site-verification" content="U6k1u155ALvzy6Z9FtuZ3ChfyMjKf-Cc3xHArCvzIFY" />
-<meta name="google-site-verification" content="arvhRQkmJ-hdqNV3bXJTYE0sq91nf_yI_RkKbxYJIuU" />  <meta charset="UTF-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0B0C0F" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -16,25 +16,20 @@
   <meta property="og:site_name" content="SilkRoute Direct" />
   <meta property="og:title" content="SilkRoute Direct — Verified China Factory Sourcing Worldwide" />
   <meta property="og:description" content="Source bulk products directly from verified China factories. Pay the factory directly with global &amp; Pakistan shipping." />
-  <meta property="og:url" content="https://silkroute-direct.ahmadiyya341.workers.dev
-/" />
-  <meta property="og:image" content="https://silkroute-direct.ahmadiyya341.workers.dev
-/icon.jpg" />
+  <meta property="og:url" content="https://silkroute-direct.ahmadiyya341.workers.dev/" />
+  <meta property="og:image" content="https://silkroute-direct.ahmadiyya341.workers.dev/icon.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SilkRoute Direct — Verified China Factory Sourcing" />
   <meta name="twitter:description" content="Direct wholesale sourcing from verified China factories for worldwide &amp; Pakistani buyers." />
-  <meta name="twitter:image" content="https://silkroute-direct.ahmadiyya341.workers.dev
-/icon.jpg" />
+  <meta name="twitter:image" content="https://silkroute-direct.ahmadiyya341.workers.dev/icon.jpg" />
   <title>SilkRoute Direct — Verified China Factory Sourcing (Worldwide &amp; Pakistan)</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "SilkRoute Direct",
-    "url": "https://silkroute-direct.ahmadiyya341.workers.dev
-/",
-    "logo": "https://silkroute-direct.ahmadiyya341.workers.dev
-/icon.jpg",
+    "url": "https://silkroute-direct.ahmadiyya341.workers.dev/",
+    "logo": "https://silkroute-direct.ahmadiyya341.workers.dev/icon.jpg",
     "description": "Verified China factory sourcing agent for bulk wholesale orders worldwide and in Pakistan.",
     "contactPoint": {
       "@type": "ContactPoint",
@@ -188,20 +183,20 @@
             </button>
           </div>
         </div>
-        <div class="grid grid-cols-2 gap-3 shrink-0">
-          <div class="bg-[#0B0C0F]/90 border border-amber-400/25 rounded-xl px-4 py-3">
+        <div class="grid grid-cols-2 gap-3 shrink-0" id="hero-batches">
+          <div id="air-batch-card" class="bg-[#0B0C0F]/90 border border-amber-400/25 rounded-xl px-4 py-3">
             <div class="flex items-center gap-1.5 text-[10px] font-bold text-amber-300 uppercase tracking-wider">
-              <i data-lucide="plane" class="w-3.5 h-3.5"></i> Air Batch #1
+              <i data-lucide="plane" class="w-3.5 h-3.5"></i> <span id="air-batch-label">Air Cargo</span>
             </div>
-            <p class="text-base sm:text-lg font-extrabold text-[#F5F2EB] mt-0.5">6 Days Left</p>
-            <p class="text-[11px] text-zinc-400">Est. 10–15 days</p>
+            <p id="air-batch-status" class="text-base sm:text-lg font-extrabold text-[#F5F2EB] mt-0.5">On Order</p>
+            <p id="air-batch-est" class="text-[11px] text-zinc-400">Est. 10–15 days</p>
           </div>
-          <div class="bg-[#0B0C0F]/90 border border-sky-400/25 rounded-xl px-4 py-3">
+          <div id="sea-batch-card" class="bg-[#0B0C0F]/90 border border-sky-400/25 rounded-xl px-4 py-3">
             <div class="flex items-center gap-1.5 text-[10px] font-bold text-sky-300 uppercase tracking-wider">
-              <i data-lucide="anchor" class="w-3.5 h-3.5"></i> Sea Batch #1
+              <i data-lucide="anchor" class="w-3.5 h-3.5"></i> <span id="sea-batch-label">Sea Cargo</span>
             </div>
-            <p class="text-base sm:text-lg font-extrabold text-[#F5F2EB] mt-0.5">14 Days Left</p>
-            <p class="text-[11px] text-zinc-400">Est. 45–55 days</p>
+            <p id="sea-batch-status" class="text-base sm:text-lg font-extrabold text-[#F5F2EB] mt-0.5">On Order</p>
+            <p id="sea-batch-est" class="text-[11px] text-zinc-400">Est. 45–55 days</p>
           </div>
         </div>
       </div>
@@ -1114,6 +1109,32 @@
     // --- Public catalog loader, install bar, new-product alerts ---
 
 
+        function renderBatches(s) {
+      s = s || {};
+      const updateCard = (prefix, cfg, defaultLabel, defaultEst) => {
+        const lblEl = document.getElementById(prefix + '-batch-label');
+        const stEl = document.getElementById(prefix + '-batch-status');
+        const estEl = document.getElementById(prefix + '-batch-est');
+        if (!lblEl || !stEl || !estEl) return;
+        const c = cfg && typeof cfg === 'object' ? cfg : null;
+        if (c && c.closeDate) {
+          const end = new Date(String(c.closeDate).slice(0, 10) + 'T23:59:59');
+          const diffMs = end.getTime() - Date.now();
+          if (Number.isFinite(diffMs) && diffMs >= 0) {
+            const days = Math.ceil(diffMs / 86400000);
+            lblEl.textContent = c.label || defaultLabel;
+            stEl.textContent = days <= 1 ? 'Closes Today' : (days + ' Days Left');
+            estEl.textContent = c.est || defaultEst;
+            return;
+          }
+        }
+        lblEl.textContent = defaultLabel;
+        stEl.textContent = 'On Order';
+        estEl.textContent = defaultEst;
+      };
+      updateCard('air', s.airBatch, 'Air Cargo', 'Est. 10–15 days');
+      updateCard('sea', s.seaBatch, 'Sea Cargo', 'Est. 45–55 days');
+    }
     function renderTrust(s) {
       const el = document.getElementById('trust'); if (!el) return;
       const a = s.about || {}, proof = s.proof || [];
@@ -1131,7 +1152,7 @@
         PUBLIC_PRODUCTS = d.products || [];
         const s = d.settings || {};
         if (s.whatsapp) WHATSAPP_NUMBER = String(s.whatsapp).replace(/\D/g, '');
-        renderAll(); renderTrust(s); checkNew();
+        renderAll(); renderTrust(s); renderBatches(s); checkNew();
       }).catch(() => { renderAll(); showToast('Catalog could not load. Check internet.'); });
     }
     function checkNew() {
@@ -1272,7 +1293,7 @@ verifyCountryCurrency();
     let activeCalcProduct = null;
     let calcCurrency = 'PKR';
     function getCalcRate() {
-      return (state && Number.isFinite(state.usdPkrRate) && state.usdPkrRate > 50)
+      return (typeof state !== 'undefined' && state && Number.isFinite(state.usdPkrRate) && state.usdPkrRate > 50)
         ? state.usdPkrRate
         : (typeof SRD_FALLBACK_USD_PKR !== 'undefined' ? SRD_FALLBACK_USD_PKR : 276.45);
     }
@@ -1320,8 +1341,9 @@ verifyCountryCurrency();
       updateProfitCalc();
     }
     function openProfitCalc(productId) {
-      activeCalcProduct = productId ? PUBLIC_PRODUCTS.find(x => String(x.id) === String(productId)) : null;
-      calcCurrency = (state && state.currency === 'USD') ? 'USD' : 'PKR';
+      const list = (typeof PUBLIC_PRODUCTS !== 'undefined' && Array.isArray(PUBLIC_PRODUCTS)) ? PUBLIC_PRODUCTS : [];
+      activeCalcProduct = productId ? list.find(x => String(x.id) === String(productId)) : null;
+      calcCurrency = (typeof state !== 'undefined' && state && state.currency === 'USD') ? 'USD' : 'PKR';
       const rate = getCalcRate();
       const modal = document.getElementById('profit-calc-modal');
       const titleEl = document.getElementById('pc-title');
@@ -1356,15 +1378,25 @@ verifyCountryCurrency();
       }
       syncCalcCurrencyUI();
       updateProfitCalc();
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
       if (window.lucide) lucide.createIcons();
     }
     function closeProfitCalc() {
       const modal = document.getElementById('profit-calc-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        modal.style.display = 'none';
+      }
+      document.body.style.overflow = '';
     }
+    window.openProfitCalc = openProfitCalc;
+    window.closeProfitCalc = closeProfitCalc;
     function getCalcStats() {
       const cost = Math.max(0, Number(document.getElementById('pc-cost').value) || 0);
       const sell = Math.max(0, Number(document.getElementById('pc-sell').value) || 0);
@@ -1408,8 +1440,7 @@ verifyCountryCurrency();
         `Qty: ${s.qty} pcs | Investment: ${fmtCalcMoney(s.invest)}`,
         `Est. Total Profit: ${fmtCalcMoney(s.profitTotal)}`,
         '',
-        'Check more factory rates: https://silkroute-direct.ahmadiyya341.workers.dev
-/'
+        'Check more factory rates: https://silkroute-direct.ahmadiyya341.workers.dev/'
       ].join('\n');
     }
     function shareProfitCalc() {
@@ -1429,8 +1460,14 @@ verifyCountryCurrency();
       closeProfitCalc();
       if (id) openRfqModal(id);
     }
-    document.getElementById('profit-calc-modal').addEventListener('click', (e) => {
-      if (e.target.id === 'profit-calc-modal') closeProfitCalc();
+    const _pcModalEl = document.getElementById('profit-calc-modal');
+    if (_pcModalEl) {
+      _pcModalEl.addEventListener('click', (e) => {
+        if (e.target.id === 'profit-calc-modal') closeProfitCalc();
+      });
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && _pcModalEl && _pcModalEl.style.display === 'flex') closeProfitCalc();
     });
   </script>
 

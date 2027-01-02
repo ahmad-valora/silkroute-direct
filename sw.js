@@ -1,4 +1,4 @@
-const V = 'silkroute-v6', META = 'srd-meta';
+const V = 'silkroute-v7', META = 'srd-meta';
 const CORE = ['./', './index.html', './products.json', './manifest.json', './icon.jpg'];
 
 self.addEventListener('install', e => {
