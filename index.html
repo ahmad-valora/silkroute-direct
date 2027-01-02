@@ -1172,7 +1172,14 @@
     async function regSync() {
       try { const r = await navigator.serviceWorker.ready; if (r.periodicSync) await r.periodicSync.register('check-products', { minInterval: 12 * 3600 * 1000 }); } catch (e) {}
     }
-    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch(() => {});
+    if (/\/index\.html$/i.test(location.pathname)) {
+      try { history.replaceState(null, '', location.pathname.replace(/\/index\.html$/i, '/') + location.search + location.hash); } catch (e) {}
+    }
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+        .then(reg => { try { reg.update(); } catch (e) {} })
+        .catch(() => {});
+    }
     (function () {
       const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
       const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;

@@ -1,9 +1,9 @@
 {
   "id": "./",
-  "name": "SilkRoute Direct \u2014 Wholesale Club",
+  "name": "SilkRoute Direct — Wholesale Club",
   "short_name": "SilkRoute",
   "description": "China-to-Pakistan Direct Wholesale Bulk Portal",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
